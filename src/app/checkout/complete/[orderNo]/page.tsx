@@ -315,8 +315,8 @@ export default async function CompletePage({
             <Phone size={11} style={{ display: 'inline', verticalAlign: 'middle' }} /> +880 1719-818182
           </a>{' '}
           or{' '}
-          <a href="mailto:info@bdgiftora.com" style={{ color: '#1a1a2e', fontWeight: 700 }}>
-            <Mail size={11} style={{ display: 'inline', verticalAlign: 'middle' }} /> info@bdgiftora.com
+          <a href="mailto:info@bdtreat.com" style={{ color: '#1a1a2e', fontWeight: 700 }}>
+            <Mail size={11} style={{ display: 'inline', verticalAlign: 'middle' }} /> info@bdtreat.com
           </a>
           . Have your order number ready.
         </div>

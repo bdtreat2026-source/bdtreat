@@ -126,7 +126,7 @@ export async function Footer() {
 
       {/* Copyright */}
       <div className="footer-copyright">
-        <p>© 2026 BDGiftora. All rights reserved. Managed by <a href="https://cynlex.com/" target="_blank" rel="noopener noreferrer" className="footer-cynlex-link">Cynlex Digital</a></p>
+        <p>© 2026 BDTreat. All rights reserved. Managed by <a href="https://cynlex.com/" target="_blank" rel="noopener noreferrer" className="footer-cynlex-link">Cynlex Digital</a></p>
       </div>
     </footer>
   )

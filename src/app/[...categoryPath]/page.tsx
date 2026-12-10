@@ -11,7 +11,7 @@ import type { Metadata } from 'next'
 export const revalidate = 600 // 10 min — matches CATEGORY_PAGE TTL
 
 export const metadata: Metadata = {
-  title: 'BDGiftora.com — Send Gifts to Bangladesh',
+  title: 'BDTreat.com — Send Gifts to Bangladesh',
   description: 'Send gifts to Bangladesh. Gift Delivery in Bangladesh.',
 }
 

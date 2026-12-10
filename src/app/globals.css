@@ -35,7 +35,7 @@ input, select, textarea {
   border-radius: 2px; background: #fff; color: var(--c-text);
 }
 input:focus, select:focus, textarea:focus {
-  outline: 2px solid #d6e0f5;
+  outline: 2px solid #e4ccf7;
   border-color: var(--c-brand-blue);
 }
 h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
@@ -128,13 +128,13 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 }
 .topbar-search input::placeholder { color: #999; font-style: italic; }
 .topbar-search button {
-  background: var(--c-brand-blue-dark, #5a1389);
+  background: var(--c-brand-blue-dark, #4D0087);
   color: #fff; border: none;
   width: 32px; border-radius: 0 3px 3px 0;
   display: inline-flex; align-items: center; justify-content: center;
   cursor: pointer;
 }
-.topbar-search button:hover { background: #2d3180; }
+.topbar-search button:hover { background: #3B0069; }
 
 /* Dynamic suggestion dropdown — appears under the search input while the
    user types. Positioned absolute under the input container, shadowed, full
@@ -165,7 +165,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 .topbar-search-item:hover,
 .topbar-search-item-active {
   background: #fff5f5;
-  color: var(--c-brand-red, #FC4563);
+  color: var(--c-brand-red, #DC0000);
   text-decoration: none;
 }
 .topbar-search-item img {
@@ -177,7 +177,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .topbar-search-item-price {
-  font-weight: 700; color: var(--c-brand-red, #FC4563);
+  font-weight: 700; color: var(--c-brand-red, #DC0000);
   flex-shrink: 0; font-size: 11.5px;
 }
 
@@ -194,7 +194,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 }
 .topbar-search-loading .topbar-search-spinner {
   border-color: rgba(0,0,0,0.15);
-  border-top-color: var(--c-brand-red, #FC4563);
+  border-top-color: var(--c-brand-red, #DC0000);
 }
 @keyframes topbar-spin {
   to { transform: rotate(360deg); }
@@ -768,7 +768,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 .btn-orange { background: var(--c-brand-orange); color: #fff; border: none; padding: 8px 18px; font-weight: 700; border-radius: 2px; font-size: 13px; text-decoration: none; display: inline-block; }
 .btn-orange:hover { background: var(--c-orange-dark); text-decoration: none; }
 .btn-redorange { background: var(--c-red-orange); color: #fff; border: none; padding: 8px 18px; font-weight: 700; border-radius: 2px; font-size: 13px; }
-.btn-redorange:hover { background: #c53e26; }
+.btn-redorange:hover { background: #B00000; }
 .btn-blue { background: var(--c-brand-blue-light); color: #fff; border: none; padding: 6px 14px; font-weight: 600; border-radius: 2px; font-size: 12px; text-decoration: none; display: inline-block; }
 .btn-blue:hover { background: var(--c-brand-blue); text-decoration: none; }
 
@@ -850,11 +850,11 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 .alert-success { background: var(--c-green-soft); border-color: var(--c-brand-green); color: var(--c-brand-green-dark); }
 .alert-info { background: #fff8e1; border-color: #ffe082; color: #6d5800; }
 /* Warning block used by the cart minimum-order notice — uses the brand
-   pink so it stands out but matches the new palette. */
+   red tint so it stands out and matches the BDTreat palette. */
 .alert-warn {
   background: var(--c-pink-soft);
   border-color: var(--c-brand-red);
-  color: #8a1a2c;
+  color: #8A0000;
 }
 .alert-warn strong { color: var(--c-brand-red-dark); }
 
@@ -993,7 +993,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   flex-direction: column;
 }
 .admin-topbar {
-  background: #1a1a2e;
+  background: #2D0052;
   color: #fff;
   position: sticky;
   top: 0;
@@ -1042,7 +1042,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  background: #dc3545;
+  background: #DC0000;
   color: #fff;
   border: none;
   padding: 6px 14px;
@@ -1050,7 +1050,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   font-size: 13px;
   cursor: pointer;
 }
-.admin-logout-btn:hover { background: #c82333; }
+.admin-logout-btn:hover { background: #B00000; }
 .admin-body {
   flex: 1;
   display: flex;
@@ -1083,13 +1083,13 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 }
 .admin-nav-item:hover {
   background: #f5f5f5;
-  color: #1a1a2e;
+  color: #4D0087;
   text-decoration: none;
 }
 .admin-nav-item.active {
-  background: #eef2ff;
-  color: #1a1a2e;
-  border-left-color: #4f46e5;
+  background: #F6EEFC;
+  color: #4D0087;
+  border-left-color: #6A00B8;
   font-weight: 600;
 }
 .admin-sidebar-overlay {
@@ -1139,7 +1139,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   margin: 0;
 }
 .admin-back-link {
-  color: #4f46e5;
+  color: #6A00B8;
   font-size: 13px;
   text-decoration: none;
   margin-bottom: 16px;
@@ -1159,10 +1159,10 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   cursor: pointer;
   text-decoration: none;
 }
-.admin-btn-primary { background: #4f46e5; color: #fff; }
-.admin-btn-primary:hover { background: #4338ca; }
-.admin-btn-danger { background: #dc3545; color: #fff; }
-.admin-btn-danger:hover { background: #c82333; }
+.admin-btn-primary { background: #6A00B8; color: #fff; }
+.admin-btn-primary:hover { background: #4D0087; }
+.admin-btn-danger { background: #DC0000; color: #fff; }
+.admin-btn-danger:hover { background: #B00000; }
 .admin-btn-success { background: #16a34a; color: #fff; }
 .admin-btn-success:hover { background: #15803d; }
 .admin-btn-outline { background: #fff; color: #555; border: 1px solid #ddd; }
@@ -1463,7 +1463,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   .home-section-4 .product-grid { grid-template-columns: repeat(4, 1fr); }
 }
 
-/* ---------------- Footer (bdgiftora.com style) ---------------- */
+/* ---------------- Footer (bdtreat.com style) ---------------- */
 .site-footer {
   background: var(--c-brand-red);
   color: #fff;

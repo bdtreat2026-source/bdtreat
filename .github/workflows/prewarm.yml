@@ -1,6 +1,6 @@
 # Cache pre-warm workflow
 # ------------------------
-# Hits https://www.bdgiftora.com/api/cron/prewarm every 10 minutes so the ISR
+# Hits https://www.bdtreat.com/api/cron/prewarm every 10 minutes so the ISR
 # cache stays warm and the Vercel serverless function doesn't go cold between
 # real visitors.
 #
@@ -15,7 +15,7 @@
 #   3. Set the same value as a GitHub Actions secret named CRON_SECRET
 #      (Settings → Secrets and variables → Actions → New repository secret)
 #   4. (Optional) Set SITE_URL if you want to target a different domain
-#      (defaults to https://www.bdgiftora.com)
+#      (defaults to https://www.bdtreat.com)
 #
 # Once merged to main, this workflow runs automatically every 10 min.
 # Logs: GitHub → Actions tab → "Cache pre-warm"
@@ -47,7 +47,7 @@ jobs:
       - name: Hit prewarm endpoint
         env:
           CRON_SECRET: ${{ secrets.CRON_SECRET }}
-          SITE_URL: ${{ vars.SITE_URL || 'https://www.bdgiftora.com' }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://www.bdtreat.com' }}
         run: |
           if [ -z "$CRON_SECRET" ]; then
             echo "::error::CRON_SECRET GitHub Actions secret is not set. See .github/workflows/prewarm.yml for setup instructions."

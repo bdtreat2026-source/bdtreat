@@ -2,24 +2,24 @@
 // Owner-editable parts mirror DB Setting rows at runtime.
 
 export const siteConfig = {
-  brand: 'BDGiftora.com',
-  brandShort: 'BDGiftora',
-  brandParts: { first: 'BD', second: 'Gift', third: '.com' },
-  // Wordmark colours match the uploaded logo (BD=red, Giftora=purple, .com=red)
-  brandColors: { first: 'var(--c-brand-red)', second: 'var(--c-brand-red)', third: 'var(--c-brand-red)' },
+  brand: 'BDTreat.com',
+  brandShort: 'BDTreat',
+  brandParts: { first: 'BD', second: 'Treat', third: '.com' },
+  // Wordmark colours match the uploaded BDTreat logo (BD=purple, Treat=red)
+  brandColors: { first: 'var(--c-brand-blue)', second: 'var(--c-brand-red)', third: 'var(--c-brand-blue)' },
   logoUrl: '/brand-logo.jpg',
-  tagline: 'Gift Delivery in Bangladesh',
+  tagline: 'Make Life Sweeter — Gift Delivery in Bangladesh',
   taglineBn: '২০০৪ সাল থেকে সেবা দিচ্ছি',
-  legalName: 'BDGiftora',
+  legalName: 'BDTreat',
   abn: '00 000 000 000',
   tradeLicense: 'Gift Delivery Service Trading License in Bangladesh (Sample — update with real license)',
-  // Contact info — bdgift.com numbers
-  email: 'info@bdgiftora.com',
+  // Contact info
+  email: 'info@bdtreat.com',
   phone: '+8801719818182',
   whatsapp: '+8801719818182',
   address: '21/3, Johurabad, Darussalam, Mirpur 1, Dhaka 1216',
   defaultCitySlug: 'dhaka',
-  orderPrefix: 'BG',
+  orderPrefix: 'BT',
   defaultCurrency: 'USD',
   currencies: ['USD', 'AUD', 'GBP', 'CAD', 'EUR', 'INR', 'SGD', 'AED'] as const,
   locales: ['en', 'bn'] as const,
@@ -31,14 +31,14 @@ export const siteConfig = {
     bkashPersonalNumber: '+8801719818182',
     bkashMerchantNumber: '', // leave empty if not used
     bankAccount: {
-      name: 'BDGiftora',
+      name: 'BDTreat',
       bank: 'Dutch-Bangla Bank',
       branch: 'Mirpur 1, Dhaka',
       account: '0000000000000000',
       swift: 'DBBLBDDH',
     },
     westernUnion: {
-      beneficiaryName: 'BDGiftora',
+      beneficiaryName: 'BDTreat',
       city: 'Dhaka',
       country: 'Bangladesh',
     },

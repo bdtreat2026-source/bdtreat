@@ -168,9 +168,9 @@ export function CheckoutInvoiceView({ loggedIn }: { loggedIn: boolean }) {
           <input
             name="captcha"
             required
-            placeholder="Type: BDGIFT"
-            pattern="BDGIFT"
-            title="Please type BDGIFT"
+            placeholder="Type: BDTREAT"
+            pattern="BDTREAT"
+            title="Please type BDTREAT"
             style={{ maxWidth: 200 }}
           />
         </div>

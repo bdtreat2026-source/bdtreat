@@ -6,18 +6,19 @@ import { Toaster } from '@/components/ui/sonner'
 import { siteConfig } from '@/config/site'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://bdgiftora.com'),
+  metadataBase: new URL('https://bdtreat.com'),
   title: {
     default: `${siteConfig.brand} — ${siteConfig.tagline}`,
     template: `%s — ${siteConfig.brand}`,
   },
   description:
-    'Order gift, cake, flower online for home delivery in Bangladesh. BDGiftora.com is the most trusted online gift shop for Bangladesh with over 1700 gift products. Discount available.',
+    'Order gift, cake, flower online for home delivery in Bangladesh. BDTreat.com is the most trusted online gift shop for Bangladesh with over 1700 gift products. Discount available.',
   keywords: [
     'gift delivery Bangladesh',
     'send gift to Bangladesh',
-    'BDGiftora',
-    'bdgiftora.com',
+    'BDTreat',
+    'BD Treat',
+    'bdtreat.com',
     'cake delivery Dhaka',
     'flower delivery Bangladesh',
   ],
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     description: 'Order gift, cake, flower online for home delivery in Bangladesh.',
     type: 'website',
     siteName: siteConfig.brand,
-    images: [{ url: siteConfig.logoUrl, width: 1254, height: 1254, alt: siteConfig.brand }],
+    images: [{ url: siteConfig.logoUrl, width: 1024, height: 1024, alt: siteConfig.brand }],
   },
   icons: {
     icon: [{ url: siteConfig.logoUrl, type: 'image/jpeg' }],

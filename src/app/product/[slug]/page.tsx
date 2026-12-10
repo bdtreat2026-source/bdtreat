@@ -34,16 +34,16 @@ export async function generateMetadata({
       () => loadProductDetail(slug),
     )
     if (!result) {
-      return { title: 'Product — BDGiftora.com' }
+      return { title: 'Product — BDTreat.com' }
     }
     const { product } = result
     const i18n = product.i18n[0]
     const name = i18n?.name || product.slug
-    const metaTitle = i18n?.metaTitle || `${name} — BDGiftora.com`
+    const metaTitle = i18n?.metaTitle || `${name} — BDTreat.com`
     const metaDescription =
       i18n?.metaDescription ||
       i18n?.shortDescription?.split('|')[0] ||
-      `Order ${name} online for gift delivery in Bangladesh. BDGiftora.com.`
+      `Order ${name} online for gift delivery in Bangladesh. BDTreat.com.`
     return {
       title: metaTitle,
       description: metaDescription,
@@ -56,7 +56,7 @@ export async function generateMetadata({
       },
     }
   } catch {
-    return { title: 'Product — BDGiftora.com' }
+    return { title: 'Product — BDTreat.com' }
   }
 }
 

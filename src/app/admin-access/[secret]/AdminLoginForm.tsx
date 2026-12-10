@@ -42,7 +42,7 @@ export function AdminLoginForm({ validSecret }: { validSecret: boolean }) {
         alignItems: 'center',
         justifyContent: 'center',
         background:
-          'linear-gradient(135deg, #4a1f6e 0%, #5b2a86 50%, #2d1247 100%)',
+          'linear-gradient(135deg, #4D0087 0%, #6A00B8 50%, #2D0052 100%)',
         padding: 20,
         fontFamily: 'Arial, Helvetica, sans-serif',
       }}
@@ -64,7 +64,7 @@ export function AdminLoginForm({ validSecret }: { validSecret: boolean }) {
               height: 64,
               margin: '0 auto 14px',
               borderRadius: '50%',
-              background: 'linear-gradient(135deg, #5b2a86, #4a1f6e)',
+              background: 'linear-gradient(135deg, #6A00B8, #DC0000)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -73,11 +73,11 @@ export function AdminLoginForm({ validSecret }: { validSecret: boolean }) {
           >
             <ShieldCheck size={32} />
           </div>
-          <h1 style={{ fontSize: 20, color: '#4a1f6e', margin: '0 0 4px', fontWeight: 700 }}>
+          <h1 style={{ fontSize: 20, color: '#6A00B8', margin: '0 0 4px', fontWeight: 700 }}>
             Admin Access
           </h1>
           <p style={{ fontSize: 12, color: '#888', margin: 0 }}>
-            BDGiftora.com Control Panel
+            BDTreat.com Control Panel
           </p>
         </div>
 
@@ -188,7 +188,7 @@ export function AdminLoginForm({ validSecret }: { validSecret: boolean }) {
             style={{
               width: '100%',
               padding: '12px',
-              background: 'linear-gradient(135deg, #5b2a86, #4a1f6e)',
+              background: 'linear-gradient(135deg, #6A00B8, #4D0087)',
               color: '#fff',
               border: 'none',
               borderRadius: 4,

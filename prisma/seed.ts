@@ -476,7 +476,7 @@ const mosaicBanners = [
     link: '/about-us',
     payload: JSON.stringify({
       kind: 'promo',
-      heading: 'উপহার পাঠান — কাছে থাকুন উপহারবিডি.কম',
+      heading: 'উপহার পাঠান — কাছে থাকুন বিডিট্রিট.কম',
       ctaLabel: 'About Us',
       image: '/placeholders/mosaic/teddy.svg',
     }),
@@ -551,22 +551,22 @@ const cmsPages: { slug: string; en: { title: string; body: string }; bn: { title
     slug: 'about-us',
     en: {
       title: 'About Us',
-      body: '<p>UpoharBd is a Bangladesh-based gift delivery service connecting the Bangladeshi diaspora with their loved ones back home. Since 2017 we have delivered cakes, flowers, food, and gifts across Dhaka, Chittagong, and Sylhet.</p><p>Every delivery is hand-checked by our local team. We work with renowned bakeries such as Coopers, Mr. Baker, Well Food, and Kings, and partner with top flower suppliers and confectioners across the country.</p><p>Our promise: fresh products, on-time delivery, and a photo confirmation so you know your gift reached the right hands.</p>',
+      body: '<p>BDTreat is a Bangladesh-based gift delivery service connecting the Bangladeshi diaspora with their loved ones back home. Since 2017 we have delivered cakes, flowers, food, and gifts across Dhaka, Chittagong, and Sylhet.</p><p>Every delivery is hand-checked by our local team. We work with renowned bakeries such as Coopers, Mr. Baker, Well Food, and Kings, and partner with top flower suppliers and confectioners across the country.</p><p>Our promise: fresh products, on-time delivery, and a photo confirmation so you know your gift reached the right hands.</p>',
     },
     bn: {
       title: 'আমাদের সম্পর্কে',
-      body: '<p>উপহারবিডি একটি বাংলাদেশ-ভিত্তিক উপহার ডেলিভারি পরিষেবা যা প্রবাসী বাংলাদেশিদের তাদের প্রিয়জনের সাথে যুক্ত করে। ২০১৭ সাল থেকে আমরা ঢাকা, চট্টগ্রাম এবং সিলেট জুড়ে কেক, ফুল, খাবার ও উপহার পৌঁছে দিচ্ছি।</p><p>প্রতিটি ডেলিভারি আমাদের স্থানীয় দলের দ্বারা যাচাই করা হয়। আমরা কুপার্স, মিস্টার বেকার, ওয়েল ফুড, কিংস এর মতো খ্যাতনামা বেকারির সাথে কাজ করি।</p><p>আমাদের প্রতিশ্রুতি: তাজা পণ্য, সময়মতো ডেলিভারি এবং একটি ফটো নিশ্চিতকরণ।</p>',
+      body: '<p>বিডি ট্রিট একটি বাংলাদেশ-ভিত্তিক উপহার ডেলিভারি পরিষেবা যা প্রবাসী বাংলাদেশিদের তাদের প্রিয়জনের সাথে যুক্ত করে। ২০১৭ সাল থেকে আমরা ঢাকা, চট্টগ্রাম এবং সিলেট জুড়ে কেক, ফুল, খাবার ও উপহার পৌঁছে দিচ্ছি।</p><p>প্রতিটি ডেলিভারি আমাদের স্থানীয় দলের দ্বারা যাচাই করা হয়। আমরা কুপার্স, মিস্টার বেকার, ওয়েল ফুড, কিংস এর মতো খ্যাতনামা বেকারির সাথে কাজ করি।</p><p>আমাদের প্রতিশ্রুতি: তাজা পণ্য, সময়মতো ডেলিভারি এবং একটি ফটো নিশ্চিতকরণ।</p>',
     },
   },
   {
     slug: 'how-to-order-gift',
     en: {
       title: 'How to Order a Gift',
-      body: '<p>Ordering a gift on UpoharBd takes only a few minutes. Browse the catalogue by category or use the search bar at the top of the page.</p><p>Open any product page, choose the quantity (and variant for cakes), add an optional message on cake, then click <strong>Add to Basket</strong>. When you are ready, click <strong>Checkout »</strong> from your basket.</p><p>Fill in your invoice information, delivery details (recipient name, address, city, date and time slot), then choose a payment method. You will receive an order number by e-mail that you can use to track your delivery.</p>',
+      body: '<p>Ordering a gift on BDTreat takes only a few minutes. Browse the catalogue by category or use the search bar at the top of the page.</p><p>Open any product page, choose the quantity (and variant for cakes), add an optional message on cake, then click <strong>Add to Basket</strong>. When you are ready, click <strong>Checkout »</strong> from your basket.</p><p>Fill in your invoice information, delivery details (recipient name, address, city, date and time slot), then choose a payment method. You will receive an order number by e-mail that you can use to track your delivery.</p>',
     },
     bn: {
       title: 'উপহার অর্ডার করার নিয়ম',
-      body: '<p>উপহারবিডিতে অর্ডার করা মাত্র কয়েক মিনিটের ব্যাপার। বিভাগ অনুসারে ক্যাটালগ ব্রাউজ করুন বা উপরের সার্চ বার ব্যবহার করুন।</p><p>যেকোনো পণ্য পেজ খুলুন, পরিমাণ নির্বাচন করুন, কেকে বার্তা যোগ করুন, তারপর <strong>অ্যাড টু বাস্কেট</strong> ক্লিক করুন। প্রস্তুত হলে <strong>চেকআউট »</strong> ক্লিক করুন।</p><p>আপনার চালান তথ্য, ডেলিভারি তথ্য পূরণ করুন, তারপর পেমেন্ট পদ্ধতি নির্বাচন করুন।</p>',
+      body: '<p>বিডি ট্রিটে অর্ডার করা মাত্র কয়েক মিনিটের ব্যাপার। বিভাগ অনুসারে ক্যাটালগ ব্রাউজ করুন বা উপরের সার্চ বার ব্যবহার করুন।</p><p>যেকোনো পণ্য পেজ খুলুন, পরিমাণ নির্বাচন করুন, কেকে বার্তা যোগ করুন, তারপর <strong>অ্যাড টু বাস্কেট</strong> ক্লিক করুন। প্রস্তুত হলে <strong>চেকআউট »</strong> ক্লিক করুন।</p><p>আপনার চালান তথ্য, ডেলিভারি তথ্য পূরণ করুন, তারপর পেমেন্ট পদ্ধতি নির্বাচন করুন।</p>',
     },
   },
   {
@@ -595,22 +595,22 @@ const cmsPages: { slug: string; en: { title: string; body: string }; bn: { title
     slug: 'terms-and-conditions',
     en: {
       title: 'Terms and Conditions',
-      body: '<p>By placing an order with UpoharBd you agree to these terms. Prices are listed in Bangladeshi Taka (BDT) and converted to your selected currency at the rate in effect at order placement.</p><p>We reserve the right to substitute equivalent products if a listed item is unavailable, with notification to the sender. Perishable items cannot be returned; defective products will be replaced or refunded at our discretion.</p><p>Personal data is stored in accordance with Bangladesh privacy regulations and is never shared with third parties for marketing.</p>',
+      body: '<p>By placing an order with BDTreat you agree to these terms. Prices are listed in Bangladeshi Taka (BDT) and converted to your selected currency at the rate in effect at order placement.</p><p>We reserve the right to substitute equivalent products if a listed item is unavailable, with notification to the sender. Perishable items cannot be returned; defective products will be replaced or refunded at our discretion.</p><p>Personal data is stored in accordance with Bangladesh privacy regulations and is never shared with third parties for marketing.</p>',
     },
     bn: {
       title: 'শর্তাবলী',
-      body: '<p>উপহারবিডিতে অর্ডার করার মাধ্যমে আপনি এই শর্তাবলীতে সম্মত হন। মূল্য বাংলাদেশি টাকায় (BDT) নির্ধারিত এবং অর্ডারের সময় হার অনুযায়ী আপনার নির্বাচিত মুদ্রায় রূপান্তরিত হয়।</p><p>তালিকাভুক্ত আইটেম অনুপলব্ধ হলে আমরা সমতুল্য পণ্য প্রতিস্থাপন করতে পারি। দ্রুত নষ্ট হওয়া পণ্য ফেরত দেওয়া যাবে না।</p>',
+      body: '<p>বিডি ট্রিটে অর্ডার করার মাধ্যমে আপনি এই শর্তাবলীতে সম্মত হন। মূল্য বাংলাদেশি টাকায় (BDT) নির্ধারিত এবং অর্ডারের সময় হার অনুযায়ী আপনার নির্বাচিত মুদ্রায় রূপান্তরিত হয়।</p><p>তালিকাভুক্ত আইটেম অনুপলব্ধ হলে আমরা সমতুল্য পণ্য প্রতিস্থাপন করতে পারি। দ্রুত নষ্ট হওয়া পণ্য ফেরত দেওয়া যাবে না।</p>',
     },
   },
   {
     slug: 'home-about',
     en: {
       title: 'About Our Service',
-      body: '<p>UpoharBd is the trusted gift-delivery partner for Bangladeshis living abroad. From New York to Sydney, our customers rely on us to deliver joy to their families in Dhaka, Chittagong, Sylhet and beyond.</p><p>Our catalogue includes fresh flowers from local florists, cakes from renowned Dhaka bakeries, traditional sweets, hand-picked teddy bears, and personalised gifts that carry your message across the miles.</p><p>Every order comes with free red roses, gift wrapping, a greeting card with your personal message, and a photo confirmation so you can see your loved one\'s smile.</p>',
+      body: '<p>BDTreat is the trusted gift-delivery partner for Bangladeshis living abroad. From New York to Sydney, our customers rely on us to deliver joy to their families in Dhaka, Chittagong, Sylhet and beyond.</p><p>Our catalogue includes fresh flowers from local florists, cakes from renowned Dhaka bakeries, traditional sweets, hand-picked teddy bears, and personalised gifts that carry your message across the miles.</p><p>Every order comes with free red roses, gift wrapping, a greeting card with your personal message, and a photo confirmation so you can see your loved one\'s smile.</p>',
     },
     bn: {
       title: 'আমাদের পরিষেবা সম্পর্কে',
-      body: '<p>প্রবাসে বসবাসরত বাংলাদেশিদের জন্য উপহারবিডি একটি বিশ্বস্ত উপহার ডেলিভারি সঙ্গী।</p><p>আমাদের ক্যাটালগে রয়েছে তাজা ফুল, খ্যাতনামা বেকারির কেক, ঐতিহ্যবাহী মিষ্টি, টেডি বিয়ার, এবং পার্সোনালাইজড উপহার।</p><p>প্রতিটি অর্ডারে ফ্রি লাল গোলাপ, গিফট র‍্যাপিং, গ্রিটিং কার্ড এবং ফটো নিশ্চিতকরণ অন্তর্ভুক্ত।</p>',
+      body: '<p>প্রবাসে বসবাসরত বাংলাদেশিদের জন্য বিডি ট্রিট একটি বিশ্বস্ত উপহার ডেলিভারি সঙ্গী।</p><p>আমাদের ক্যাটালগে রয়েছে তাজা ফুল, খ্যাতনামা বেকারির কেক, ঐতিহ্যবাহী মিষ্টি, টেডি বিয়ার, এবং পার্সোনালাইজড উপহার।</p><p>প্রতিটি অর্ডারে ফ্রি লাল গোলাপ, গিফট র‍্যাপিং, গ্রিটিং কার্ড এবং ফটো নিশ্চিতকরণ অন্তর্ভুক্ত।</p>',
     },
   },
   {
@@ -1358,11 +1358,11 @@ async function main(): Promise<void> {
   // --- Settings --------------------------------------------------------------
   console.log('⚙️  Seeding settings...')
   const settings: { key: string; value: unknown }[] = [
-    { key: 'site.brand', value: 'UpoharBd' },
-    { key: 'site.phone', value: '+880 1700-000000' },
-    { key: 'site.email', value: 'support@upoharbd.example' },
-    { key: 'site.tagline', value: 'Gift Delivery in Bangladesh' },
-    { key: 'site.legalName', value: 'Upohar Bangladesh' },
+    { key: 'site.brand', value: 'BDTreat.com' },
+    { key: 'site.phone', value: '+8801719818182' },
+    { key: 'site.email', value: 'info@bdtreat.com' },
+    { key: 'site.tagline', value: 'Make Life Sweeter — Gift Delivery in Bangladesh' },
+    { key: 'site.legalName', value: 'BDTreat' },
   ]
   for (const s of settings) {
     await db.setting.create({

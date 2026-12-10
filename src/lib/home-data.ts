@@ -121,7 +121,7 @@ async function buildHomeData(LOCALE: string = 'en') {
         { label: 'Customer Testimonials', href: '/testimonials' },
       ],
       news: [
-        { title: 'Celebrating Connections: BDGiftora.com Gift Delivery', slug: 'about-us' },
+        { title: 'Celebrating Connections: BDTreat.com Gift Delivery', slug: 'about-us' },
         { title: "Valentine's Day Romantic Gifts in Bangladesh", slug: 'valentines-day-gift-packages' },
       ],
     },

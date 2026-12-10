@@ -342,7 +342,7 @@ export function ProductEditModal({
                 <input
                   value={data.metaTitle}
                   onChange={(e) => setData({ ...data, metaTitle: e.target.value })}
-                  placeholder="Auto: {Product Name} — BDGiftora.com"
+                  placeholder="Auto: {Product Name} — BDTreat.com"
                   maxLength={70}
                   style={{ flex: 1 }}
                 />

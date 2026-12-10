@@ -27,7 +27,7 @@ export default function GlobalError({
         fontFamily: 'Arial, sans-serif',
       }}
     >
-      <h1 style={{ fontSize: 22, color: '#4a9c2e', marginBottom: 8 }}>Something went wrong</h1>
+      <h1 style={{ fontSize: 22, color: '#DC0000', marginBottom: 8 }}>Something went wrong</h1>
       <p style={{ fontSize: 13, color: '#666', maxWidth: 460, marginBottom: 20 }}>
         We hit a temporary issue while loading this page. This is usually a brief connection hiccup
         with our database. Please try again — it typically works on the next attempt.
@@ -37,7 +37,7 @@ export default function GlobalError({
           type="button"
           onClick={reset}
           style={{
-            background: '#4a9c2e',
+            background: '#6A00B8',
             color: '#fff',
             border: 'none',
             padding: '8px 18px',
@@ -52,7 +52,7 @@ export default function GlobalError({
         <Link
           href="/"
           style={{
-            background: '#f08a24',
+            background: '#DC0000',
             color: '#fff',
             padding: '8px 18px',
             borderRadius: 2,

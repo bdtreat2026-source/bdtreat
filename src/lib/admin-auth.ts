@@ -11,7 +11,7 @@ const ADMIN_MAX_AGE = 60 * 60 * 8 // 8 hours (shorter than customer sessions)
 const SECRET = process.env.AUTH_SECRET || 'upoharbd-dev-secret-change-me'
 
 export const ADMIN_CREDENTIALS = {
-  username: process.env.ADMIN_USERNAME || 'bdgiftora.admin',
+  username: process.env.ADMIN_USERNAME || 'bdtreat.admin',
   password: process.env.ADMIN_PANEL_PASSWORD || 'admin123',
 }
 

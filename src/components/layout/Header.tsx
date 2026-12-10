@@ -37,10 +37,10 @@ export function Header() {
       <div className="header-inner">
         {/* === LEFT: logo + WhatsApp CTA === */}
         <div className="header-left">
-          <Link href="/" className="logo-block" aria-label="BDGiftora.com — Home">
+          <Link href="/" className="logo-block" aria-label="BDTreat.com — Home">
             <Image
               src="/brand-logo.jpg"
-              alt="BDGiftora.com"
+              alt="BDTreat.com"
               width={200}
               height={110}
               className="logo-img"

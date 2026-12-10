@@ -25,7 +25,7 @@
 // The list can be tuned. Each request adds ~50-300ms of work; total run
 // time ~5-10s for ~15 URLs. Vercel Hobby allows cron jobs (free tier: 2 jobs).
 
-const PREWARM_BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bdgiftora.com'
+const PREWARM_BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.bdtreat.com'
 
 const PREWARM_PATHS: string[] = [
   '/',

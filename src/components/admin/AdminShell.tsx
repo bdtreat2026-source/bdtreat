@@ -45,7 +45,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
             >
               {sidebarOpen ? <X size={20} /> : <Menu size={20} />}
             </button>
-            <span className="admin-brand">BDGiftora.com Admin</span>
+            <span className="admin-brand">BDTreat.com Admin</span>
           </div>
           <div className="admin-topbar-right">
             <Link href="/" className="admin-view-site" target="_blank">

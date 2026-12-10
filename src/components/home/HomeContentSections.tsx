@@ -1,4 +1,4 @@
-// Static homepage content sections for BDGiftora.com
+// Static homepage content sections for BDTreat.com
 // Branded content + FAQ with answers
 
 export function HomeContentSections() {
@@ -6,11 +6,11 @@ export function HomeContentSections() {
     <div className="home-content-sections">
       {/* Welcome */}
       <section className="home-content-section">
-        <h2 className="home-content-h2">Welcome to BDGiftora.com</h2>
+        <h2 className="home-content-h2">Welcome to BDTreat.com</h2>
         <p>
           Send gifts to Bangladesh easily and quickly. You have plans to send presents to friends,
           family, and other loved ones in Bangladesh, but you live distant from your loved ones.
-          Distance may become an obstacle in such scenarios. BDGiftora.com, a trusted online gift
+          Distance may become an obstacle in such scenarios. BDTreat.com, a trusted online gift
           shop in Bangladesh, is here to help you overcome this obstacle and celebrate the happiness
           of giving gifts to your loved ones in Bangladesh. We are the most reputable and secure
           online gift shop in Bangladesh, where you can order personalised gift products from any
@@ -31,7 +31,7 @@ export function HomeContentSections() {
           to their loved ones on special occasions like Eid, Pohela Boishakh, birthdays, anniversaries,
           Father&apos;s Day, Mother&apos;s Day, Valentine&apos;s Day, New Year, Christmas, and more. One
           can send cakes, chocolate boxes, flower bouquets, ice cream, sweet boxes, and more to
-          celebrate these special occasions. BDGiftora.com ensures every order is delivered on time
+          celebrate these special occasions. BDTreat.com ensures every order is delivered on time
           and with care.
         </p>
       </section>
@@ -41,7 +41,7 @@ export function HomeContentSections() {
         <h3 className="home-content-h3">Send Mother&apos;s Day Gifts to Bangladesh with Love</h3>
         <p>
           Mother&apos;s Day is a special time to show love and appreciation to your mother. Even if you
-          are far away, you can still make her feel happy with thoughtful gifts. With BDGiftora.com,
+          are far away, you can still make her feel happy with thoughtful gifts. With BDTreat.com,
           it is easy to send Mother&apos;s Day gifts to Bangladesh from anywhere in the world. Choose
           from flowers, cakes, chocolates, personalised gifts, and special hampers to make her day
           memorable. With same-day delivery in Dhaka and fast delivery across Bangladesh, your gift
@@ -55,7 +55,7 @@ export function HomeContentSections() {
         <p>
           Father&apos;s Day is the perfect time to appreciate your father&apos;s love and support. Even if
           you are far away, you can still make him feel special with thoughtful gifts. With
-          BDGiftora.com, it is easy to send Father&apos;s Day gifts to Bangladesh from anywhere in the
+          BDTreat.com, it is easy to send Father&apos;s Day gifts to Bangladesh from anywhere in the
           world. Choose from cakes, flowers, chocolates, and personalised gifts to surprise your dad.
           With reliable and timely delivery, your gift will reach him on time.
         </p>
@@ -68,7 +68,7 @@ export function HomeContentSections() {
           Valentine&apos;s Day is all about love and romance. No matter the distance, you can make your
           partner feel special by sending romantic gifts to Bangladesh with ease. From fresh roses
           and chocolates to special gift hampers, you can choose the perfect surprise. With fast
-          delivery options, BDGiftora.com helps you celebrate love in the most memorable way.
+          delivery options, BDTreat.com helps you celebrate love in the most memorable way.
         </p>
       </section>
 
@@ -78,7 +78,7 @@ export function HomeContentSections() {
         <p>
           It&apos;s always a bittersweet experience when a loved one decides to move to a different
           country or region of the world. Despite your bond, the distance between you and your loved
-          one could seem wider than it actually is. Don&apos;t worry; BDGiftora.com can assist you to
+          one could seem wider than it actually is. Don&apos;t worry; BDTreat.com can assist you to
           send gifts to Bangladesh from USA, Australia, the UK, Canada, and other countries worldwide
           to show your loved ones how much you care and cherish them on their birthdays, anniversaries,
           weddings, and Valentine&apos;s Day. We consistently strive to link Bangladeshis from all over
@@ -104,7 +104,7 @@ export function HomeContentSections() {
       <section className="home-content-section">
         <h2 className="home-content-h2">Special Birthday Hampers to Send in Bangladesh</h2>
         <p>
-          Without question, a person&apos;s birthday is the most important event in their life. BDGiftora.com
+          Without question, a person&apos;s birthday is the most important event in their life. BDTreat.com
           provides a selection of birthday gift hampers, depending on your relationship with the person
           whose birthday you are celebrating. A bunch of fragrant flowers, a decadent cake, or home
           accents could be great selections for your mother. A formal shirt, a frame with photos, a
@@ -116,9 +116,9 @@ export function HomeContentSections() {
         </p>
       </section>
 
-      {/* Why BDGiftora */}
+      {/* Why BDTreat */}
       <section className="home-content-section">
-        <h2 className="home-content-h2">Why BDGiftora.com?</h2>
+        <h2 className="home-content-h2">Why BDTreat.com?</h2>
         <ul className="home-content-list">
           <li>Midnight delivery of surprise gifts</li>
           <li>Return policy and a secure payment system</li>
@@ -137,7 +137,7 @@ export function HomeContentSections() {
         <h2 className="home-content-h2">FAQs</h2>
         <div className="home-faq">
           <div className="home-faq-item">
-            <h4>Q: How can I place an order on BDGiftora.com?</h4>
+            <h4>Q: How can I place an order on BDTreat.com?</h4>
             <p>A: Browse our products, add items to your cart, proceed to checkout, fill in your invoice and delivery details, choose a payment method, and confirm your order. It takes less than 5 minutes.</p>
           </div>
           <div className="home-faq-item">
@@ -162,7 +162,7 @@ export function HomeContentSections() {
           </div>
           <div className="home-faq-item">
             <h4>Q: Do you offer corporate gifting services?</h4>
-            <p>A: Yes, we offer corporate gift packages for businesses. Contact us at info@bdgiftora.com for bulk orders and corporate pricing.</p>
+            <p>A: Yes, we offer corporate gift packages for businesses. Contact us at info@bdtreat.com for bulk orders and corporate pricing.</p>
           </div>
           <div className="home-faq-item">
             <h4>Q: Do we call before delivery? What about surprise gifts in Bangladesh?</h4>
