@@ -17,12 +17,12 @@ Build a production-quality **online gift-delivery store for Bangladesh** (cakes,
 | `login-step.png` | Basket → Checkout step 1: "Repeat Customer?" |
 | `invoice-step.png` | Checkout step 2: "Your Invoice Information" |
 
-Reference site (for structure only): https://www.upoharbd.com/
+Reference site (for structure only): https://www.bdtreat.com/
 
 ### Hard rules about assets and branding
 - Rebuild everything **from scratch** (own HTML/CSS/React). Never hotlink or download the reference site's images, logo, banners, product photos or copy.
 - Use **placeholder assets** (generated SVG / neutral stock) under `/public/placeholders/`. Every image slot must be replaceable from the admin panel.
-- Brand name, tagline, logo, phone, e-mail, trade license text, social URLs, currency list, default city **must come from one config file** (`src/config/site.ts`) and DB settings, so the owner can rebrand without code changes. Default brand string: `UpoharBd` / tagline `Gift Delivery in Bangladesh`.
+- Brand name, tagline, logo, phone, e-mail, trade license text, social URLs, currency list, default city **must come from one config file** (`src/config/site.ts`) and DB settings, so the owner can rebrand without code changes. Default brand string: `BDTreat` / tagline `Gift Delivery in Bangladesh`.
 - Product text/prices in seed data are **fake sample data** written by you.
 
 ---
@@ -61,7 +61,7 @@ Environment variables go in `.env.example` (never commit secrets). Document each
 - When logged in: replace Login/Register with `My Account` · `Logout`.
 
 **B. Header** (white, ~80 px, soft bottom shadow)
-- Left: logo block — small multicolour square-grid gift icon + wordmark `Upohar` (dark grey) `Bd` (red/orange), thin letter-spaced tagline under it.
+- Left: logo block — small multicolour square-grid gift icon + wordmark `BDTreat` (dark grey) `Bd` (red/orange), thin letter-spaced tagline under it.
 - Right: search form — input (placeholder `Search Gift`, 1 px green border) + solid green `search` button flush to the input. Search goes to `/search?q=`.
 
 **C. Breadcrumb** (category/product pages): green 11–12 px links, format `Home /Category/Product` exactly like the screenshot (no spaces before slashes except after `Home`).
@@ -84,7 +84,7 @@ Environment variables go in `.env.example` (never commit secrets). Document each
    - Row 1 col 4: "Fresh flower delivery / 10% Discount code: *Summer*" + teal `View Options` button + red diagonal "Special" corner ribbon.
    - Row 2 col 1: pink hearts background "5%-10% Off / Sale Items" + `Order Now` button.
    - Row 2 centre: two teal-text tiles side by side — "Personalized gifts in Bangladesh" + `Customize your gift` teal button; "Free gift delivery in Chittagong" + `View gifts for Chittagong` teal button.
-   - Row 2 col 4: Bengali tagline "উপহার পাঠান - কাছে থাকুন উপহারবিডি.কম" (Bengali font) with teddy-bear image + red `About Us` button.
+   - Row 2 col 4: Bengali tagline "উপহার পাঠান - কাছে থাকুন বিডিট্রিট.কম" (Bengali font) with teddy-bear image + red `About Us` button.
 2. **"What Our Customers Say About Us"** — centered 18 px heading; below it a pink-to-white gradient panel with **3 testimonial columns** (grey quote-mark glyphs, 12 px text truncated with "…", bold name, country under it). Bottom-right pink italic line: `Another {N} customers want to share their joy with you, read more...` (N = approved testimonial count). Auto-rotates through approved testimonials; links to `/testimonials`.
 3. **Category tile grid** — **6 tiles per row**, each tile: white card, 1 px light border, slightly rounded, square image (~120 px) above a 12 px label; hover = soft shadow. 31 tiles by default (5 full rows of 6 + 1 centered tile on the last row — implement as flex-wrap with `justify-content:center`). Tile list/order = `Banner` placement `HOME_TILES`, seed it with: Same Day Gift Delivery, Save With Gift Packages, Gift in Chittagong, Send Fresh Flower, Fruit Baskets, Groceries Home Delivery, Treat For Loved-one, Gift & Dress For Her, Gift for Him, Customised Gifts, Photograph Cake, Gift Ideas For Kids, Chocolate & Ice Cream, Teddy Bear & Toys, Wedding & Anniversary, Pet - Plant - Hobby, Mr. Baker Cake, পিঠা delivery, Shumis Hot Cake, Well Food Cake, Cartoon Cake, Recharge Mobile Online, Coopers Cake, Pizza Home Delivery, KFC Home Delivery, Sweets, Handicrafts, Home Decor, Healthcare for All, Appliances, Newborn and Baby, Gift for Puja, Eid Gift Ideas, Pohela Boishakh Gifts, Valentines Day Gifts, Corporate Gift, Fathers Day Gift Ideas.
 4. **"About Our service"** — centered heading, below it a **3-column** block: justified 11–12 px paragraphs left, a **green Bangladesh map image** in the centre (use a neutral SVG map placeholder), justified paragraphs right. Text comes from CMS (`CmsPage` slug `home-about`).

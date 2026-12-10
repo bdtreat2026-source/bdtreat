@@ -649,7 +649,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 }
 .sort-select { height: 26px; }
 
-/* ---------------- Product grid + card (bdgift style) ---------------- */
+/* ---------------- Product grid + card (BDTreat style) ---------------- */
 .product-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-items: start;
 }
@@ -1270,7 +1270,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   .admin-content { padding: 16px; }
 }
 
-/* ---------------- Sidebar widgets (bdgift.com style) ---------------- */
+/* ---------------- Sidebar widgets (BDTreat.com style) ---------------- */
 .sidebar-widget {
   margin-bottom: 0;
   border-bottom: 1px solid var(--c-line);
@@ -1639,7 +1639,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 .pay-bkash { color: #e2136e; }
 .pay-mc { padding: 4px 6px; }
 
-/* Product detail tabs (accordion style — bdgift.com reference) */
+/* Product detail tabs (accordion style — BDTreat.com) */
 .product-tabs {
   margin: 20px 0;
 }

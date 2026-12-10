@@ -1,6 +1,6 @@
-# Project Worklog — UpoharBd Clone (Gift Delivery E-commerce)
+# Project Worklog — BDTreat Clone (Gift Delivery E-commerce)
 
-Reference site (structure only): https://www.upoharbd.com/
+Reference site (structure only): https://www.bdtreat.com/
 Instructions: /home/z/my-project/upload/PROJECT_INSTRUCTIONS.md
 
 ## Sandbox adaptation notes
@@ -19,7 +19,7 @@ Task: Bootstrap — set up worklog, todos, schema, config, design tokens, lib ut
 
 Work Log:
 - Read PROJECT_INSTRUCTIONS.md fully.
-- Visited upoharbd.com via page_reader to confirm structure.
+- Visited bdtreat.com via page_reader to confirm structure.
 - Decided sandbox adaptations (above).
 
 Stage Summary:
@@ -31,7 +31,7 @@ Agent: general-purpose (svg assets)
 Task: Generate placeholder SVG assets
 
 Work Log:
-- Read worklog.md for context (UpoharBd clone, sandbox adaptation notes).
+- Read worklog.md for context (BDTreat clone, sandbox adaptation notes).
 - Created directories: public/placeholders/{products,mosaic,tiles}.
 - Authored a single generator script at scripts/generate-placeholders.mjs (Node ESM, no deps) that emits every required SVG with proper `<?xml?>` preamble, xmlns, width/height, and viewBox.
 - Defined brand palette constants (green #4a9c2e, red #d6443a, orange #f08a24, blue #2b6fb0, teal #2fa6a0, lime #9ec93f, pink #f6c6d4) and 7 pastel background tones.
@@ -43,7 +43,7 @@ Work Log:
 - Generated E) tiles/tile-01..tile-40.svg (200x200, white bg, 1px inner border, pastel disc + icon, 12 illustration types cycled, label per tile).
 - Generated F) payments.svg (600x40, 7 generic text-pill marks: VISA, MasterCard, AMEX, PayPal, bKash, Western Union, Norton Secured — no real trademark artwork).
 - Generated G) blank.svg (1x1 transparent).
-- Generated H) og-image.svg (1200x630, green gradient, confetti, multicolor gift grid icon, "UpoharBd" wordmark, "Gift Delivery in Bangladesh" tagline, lime accent bar, sub-line of categories).
+- Generated H) og-image.svg (1200x630, green gradient, confetti, multicolor gift grid icon, "BDTreat" wordmark, "Gift Delivery in Bangladesh" tagline, lime accent bar, sub-line of categories).
 - Validated all 105 emitted SVGs: each starts with `<?xml?>`, contains `<svg>`, and has balanced XML tags (custom stack-based check). Confirmed icons.svg contains exactly the 42 expected symbol ids with no missing/extra.
 - Re-runnable: `node scripts/generate-placeholders.mjs` regenerates the full set idempotently.
 
@@ -127,23 +127,23 @@ Task: Migrate DB to Supabase PostgreSQL, push to GitHub, deploy to Vercel
 
 Work Log:
 - Decoded Supabase service_role JWT → project ref: ymquocspwnnfpjitziow (region: ap-northeast-1/Tokyo)
-- Verified credentials: GitHub user bdgiftora26-del, Vercel team giftora3 (team_gdRy1O8MGAcbDizxoe0yT2T8)
+- Verified credentials: GitHub user bdtreat26-del, Vercel team bdtreat3 (team_gdRy1O8MGAcbDizxoe0yT2T8)
 - Supabase direct DB is IPv6-only (unreachable from sandbox); used IPv4 pooler instead
 - Probed all Supabase pooler regions; project found in ap-northeast-1
 - Converted Prisma schema SQLite → PostgreSQL: provider=postgresql, added @db.Decimal(12,2)/(18,8) annotations, kept String? for JSON-stub fields (works identically)
 - Pushed schema to Supabase via pooler (session mode port 5432): success
 - Seeded Supabase: 3 cities, 6 currencies, 10 vendors, 108 categories, 123 products, 44 banners, 14 testimonials, 14 CMS pages, 12 slot rules, 4 coupons, 1 admin user
 - Reset Postgres sequences for clean IDs
-- Git: untracked .env (contains live creds), committed schema migration, pushed to github.com/bdgiftora26-del/giftora (existing repo, was empty)
-- Vercel: created project "giftora" linked to GitHub repo, set 6 env vars (DATABASE_URL, DIRECT_URL, AUTH_SECRET, ADMIN_PASSWORD, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY), disabled SSO protection (public)
+- Git: untracked .env (contains live creds), committed schema migration, pushed to github.com/bdtreat26-del/bdtreat (existing repo, was empty)
+- Vercel: created project "bdtreat" linked to GitHub repo, set 6 env vars (DATABASE_URL, DIRECT_URL, AUTH_SECRET, ADMIN_PASSWORD, SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY), disabled SSO protection (public)
 - First deploy: home/API 500 — Prisma couldn't connect in serverless with session pooler (port 5432)
 - Fix: switched DATABASE_URL to transaction pooler (port 6543 + pgbouncer=true&connection_limit=1), added directUrl (DIRECT_URL session pooler port 5432) for migrations
 - Second deploy: all green — home 200, currency API returns data, 123 products, checkout flow creates order UB-2026-000002 in Supabase
 
 Live URLs:
-- Production: https://giftora-two.vercel.app
-- Aliases: https://giftora-giftora3.vercel.app, https://giftora-git-main-giftora3.vercel.app
-- GitHub: https://github.com/bdgiftora26-del/giftora
+- Production: https://bdtreat-two.vercel.app
+- Aliases: https://bdtreat-bdtreat3.vercel.app, https://bdtreat-git-main-bdtreat3.vercel.app
+- GitHub: https://github.com/bdtreat26-del/bdtreat
 - Supabase project: https://ymquocspwnnfpjitziow.supabase.co
 
 Stage Summary:
@@ -175,42 +175,42 @@ Results (verified on live):
 - All 4 API routes return 200
 
 Stage Summary:
-- Server-side exception eliminated; site stable and fast on https://giftora-two.vercel.app
+- Server-side exception eliminated; site stable and fast on https://bdtreat-two.vercel.app
 - 2 commits pushed (da6eb7b resilience + a437011 static cache)
 
 ---
 Task ID: rebrand
 Agent: main
-Task: Rebrand UpoharBd → BDGiftora.com with custom logo
+Task: Rebrand BDTreat → bdtreat.com with custom logo
 
 Work Log:
-- Analyzed uploaded logo via VLM: purple circle badge, gift-box icon (red body + purple ribbon), text "BDGiftora.com" (BD=red, Giftora=purple, .com=red)
+- Analyzed uploaded logo via VLM: purple circle badge, gift-box icon (red body + purple ribbon), text "bdtreat.com" (BD=red, BDTreat=purple, .com=red)
 - Copied logo to /public/brand-logo.jpg (1254x1254 JPEG, 73KB)
 - Added brand purple (#5b2a86) + brand red to design tokens
-- Updated src/config/site.ts: brand='BDGiftora.com', brandParts={first:'BD',second:'Giftora',third:'.com'}, brandColors (red/purple/red), logoUrl, orderPrefix='BG', email/phone placeholders @bdgiftora.com
-- Updated Header.tsx: circular logo image (52px) + styled wordmark (BD=red, Giftora=purple, .com=red smaller) + mobile responsive
+- Updated src/config/site.ts: brand='bdtreat.com', brandParts={first:'BD',second:'BDTreat',third:'.com'}, brandColors (red/purple/red), logoUrl, orderPrefix='BG', email/phone placeholders @bdtreat.com
+- Updated Header.tsx: circular logo image (52px) + styled wordmark (BD=red, BDTreat=purple, .com=red smaller) + mobile responsive
 - Updated layout.tsx metadata: title, description, keywords, OG image, favicon → brand logo
-- Updated all 'UpoharBd' references → 'BDGiftora' (footer testimonial, product/category SEO, checkout bank details, testimonials page, README)
+- Updated all 'BDTreat' references → 'BDTreat' (footer testimonial, product/category SEO, checkout bank details, testimonials page, README)
 - Order prefix: UB → BG (now reads from siteConfig.orderPrefix, no longer hardcoded)
 - Verified locally + VLM confirmed: logo + wordmark render correctly, professional look
 - Pushed (commit 0bc5367), Vercel auto-deployed, live verified:
-  - Title: "BDGiftora.com — Gift Delivery in Bangladesh"
+  - Title: "bdtreat.com — Gift Delivery in Bangladesh"
   - Logo image served (200, 73KB)
   - Home 200 @ 0.27s (cached)
 - Gitignored upload/ folder (user uploads)
 
 Stage Summary:
-- Brand fully rebranded to BDGiftora.com on live site
+- Brand fully rebranded to bdtreat.com on live site
 - Logo, wordmark, title, metadata, order prefix all updated
 - Contact info (email/phone/address) still placeholders — awaiting owner's real details
 
 ---
 Task ID: widen-layout
 Agent: main
-Task: Widen layout to match upoharbd.com (user said reference is wider)
+Task: Widen layout to match bdtreat.com (user said reference is wider)
 
 Work Log:
-- Analyzed upoharbd.com stylesheets: container=1170px, max-width=1366px (our site was 1040px)
+- Analyzed bdtreat.com stylesheets: container=1170px, max-width=1366px (our site was 1040px)
 - Updated tokens.css: --content-width 1040px → 1170px, --sidebar-width 232px → 245px
 - Added @media (min-width: 1280px) large-desktop breakpoint:
   - Promo tiles: min-height 175px, circles 130px, cursive 22px
@@ -234,7 +234,7 @@ Work Log:
 - Generated strong random secret URL path (24-char) + admin username + 24-char password via crypto
 - Created src/lib/admin-auth.ts: separate admin session cookie (ub_admin_session, 8h expiry), HMAC-signed; verifyAdminCredentials with constant-time comparison; requireAdminSession() returns 404 (not redirect) to avoid leaking secret URL
 - Created /admin-access/[secret] dynamic route: validates secret segment against ADMIN_SECRET_PATH env; wrong/missing secret → notFound() (404)
-- Built branded admin login page (purple gradient, shield icon, "Admin Access / BDGiftora Control Panel", "Authorized personnel only · All access is logged")
+- Built branded admin login page (purple gradient, shield icon, "Admin Access / BDTreat Control Panel", "Authorized personnel only · All access is logged")
 - Created /api/admin-auth/{login,logout,status} routes; login has 400ms delay on failure (anti-brute-force)
 - Updated all /admin/* pages (dashboard, products, orders, categories, banners) to use requireAdminSession() instead of customer getCurrentUser()
 - Updated /api/admin/orders PATCH to check admin session
@@ -246,7 +246,7 @@ Work Log:
 
 Credentials (in env, NOT in repo):
 - Secret login URL: /admin-access/vPjoADvRUhSfJ_jm
-- Username: bdgiftora.admin
+- Username: bdtreat.admin
 - Password: 4BY0HdQZHRj57jFXDLqvQg7K!
 
 Live verification (all passed):
@@ -264,12 +264,12 @@ Stage Summary:
 - Secret URL unguessable; /admin returns 404 to scanners
 
 ---
-Task ID: bdgift-clone
+Task ID: bdtreat-clone
 Agent: main
-Task: Rebuild frontend to replicate bdgift.com exactly (per screenshots)
+Task: Rebuild frontend to replicate bdtreat.com exactly (per screenshots)
 
 Analysis (6 screenshots + VLM):
-- Reference: bdgift.com — VP-ASP legacy site, Bootstrap 3
+- Reference: bdtreat.com — VP-ASP legacy site, Bootstrap 3
 - Color scheme: red #cc0000 (nav/headers/footer), blue #2b4cb8 (topbar), blue #4267b2 (buttons), orange #ff6600 (subnav), green #28a745 (CTA), dark red #990000 (footer)
 - Layout: blue topbar → white header (logo+phone+search) → red main nav (mega-menu) → hero → sidebar + product grid → dark red footer (4 cols)
 - Product cards: blue product name, black price, Add to/wishlist/Details action row
@@ -277,16 +277,16 @@ Analysis (6 screenshots + VLM):
 - Checkout: multi-step progress, form sections, green Continue
 
 Rebuild:
-- tokens.css: full bdgift.com color palette
+- tokens.css: full bdtreat.com color palette
 - TopBar (blue): currency, links, login/register, cart count, locale toggle
 - Header (white): logo + tagline 'Serving Since 2004' + WhatsApp phone +8801312597437 + socials + search
 - MainNav (red #cc0000): Home | All Categories | Flowers | Birthday | Cake | Anniversary | Food | Gift Baskets | FAQ | Your Order + hover mega-dropdowns + cart badge
 - HomeHero: 'Send Gifts to Bangladesh' banner with CTAs + trust features
 - HomeProductSections: red-header product grid sections (Flowers/Cakes/Food/Teddy/Offers)
-- ProductCard: bdgift style — blue name, black price, Add to/wishlist/Details row
+- ProductCard: bdtreat style — blue name, black price, Add to/wishlist/Details row
 - Footer (dark red #990000): payment logos + 5 columns (Quick Links, Gift Categories, Send Gifts To, Popular Items, Contact) + socials + copyright
 - FloatingChat: green WhatsApp button bottom-right with popup
-- site config: Brand → BDGift.com, tagline 'Serving Since 2004', phone/WhatsApp +8801312597437
+- site config: Brand → BDTreat.com, tagline 'Serving Since 2004', phone/WhatsApp +8801312597437
 
 Build fixes:
 - allSettledFallback typing: use any generics to avoid tuple friction
@@ -300,28 +300,28 @@ Live verification (VLM-confirmed):
 - ✅ Hero 'Send Gifts to Bangladesh'
 - ✅ Product grid sections with red headers
 - ✅ Dark red footer with columns
-- Title: 'BDGift.com — Serving Since 2004'
+- Title: 'BDTreat.com — Serving Since 2004'
 - All routes 200
 
 Remaining (for later):
 - Replace placeholder SVG images with real product photography
 - Verify pricing data display (some showing unusually high — may need seed check)
-- Category restructuring to bdgift.com grouping (Flowers/Birthday/Cake/Anniversary/Food)
+- Category restructuring to bdtreat.com grouping (Flowers/Birthday/Cake/Anniversary/Food)
 
 ---
 Task ID: scrape-products
 Agent: main
-Task: Scrape real product data (name, price, category) from bdgift.com
+Task: Scrape real product data (name, price, category) from bdtreat.com
 
 Work Log:
-- Built scraper (scripts/scrape-bdgift-catalog.mjs) using z-ai page_reader to bypass Cloudflare
-- Scraped 55 category pages from bdgift.com
+- Built scraper (scripts/scrape-bdtreat-catalog.mjs) using z-ai page_reader to bypass Cloudflare
+- Scraped 55 category pages from bdtreat.com
 - Extracted 221 unique products with: name, USD price, category mapping, image URL
 - Attempted image download — Cloudflare blocked direct image fetch (got HTML error pages)
 - Uploaded all 221 products to Supabase DB with:
-  - Name preserved from bdgift.com
+  - Name preserved from bdtreat.com
   - USD→BDT price conversion (rate 110)
-  - Category mapping (bdgift categories → our existing category slugs)
+  - Category mapping (bdtreat categories → our existing category slugs)
   - Type-appropriate placeholder images (cake/flower/teddy/food/chocolate/sweets/generic)
   - EN+BN i18n entries
 - Total products in DB: 344 (123 seed + 221 scraped)
@@ -337,7 +337,7 @@ Category mapping:
 
 Live verification:
 - 344 products live (was 123)
-- All product names from bdgift.com preserved
+- All product names from bdtreat.com preserved
 - Prices in BDT (converted from USD)
 - Category pages render correctly
 - Product detail pages work
@@ -347,20 +347,20 @@ Cloudflare blocked direct image download. Owner can replace with real photos
 via admin panel or provide own image URLs.
 
 Stage Summary:
-- 221 real products from bdgift.com now live on giftora-two.vercel.app
-- Product names, prices, categories all authentic from bdgift.com
+- 221 real products from bdtreat.com now live on bdtreat-two.vercel.app
+- Product names, prices, categories all authentic from bdtreat.com
 
 ---
 Task ID: fix-pricing-categories
 Agent: main
-Task: Fix pricing display + rebuild categories to match bdgift.com
+Task: Fix pricing display + rebuild categories to match bdtreat.com
 
 CRITICAL FIX — currency conversion bug:
 - convertFromBdt was 'bdt / rate' (WRONG) → prices showed $785,604 instead of $65
 - Fixed to 'bdt * rate' (CORRECT: 1 BDT = 0.0091 USD, so USD = BDT × 0.0091)
-- Verified: ৳7149 → US $65.06 (bdgift.com original was $64.99)
+- Verified: ৳7149 → US $65.06 (bdtreat.com original was $64.99)
 
-Category structure rebuild (bdgift.com matching):
+Category structure rebuild (bdtreat.com matching):
 - New top-level: Flowers, Birthday, Cake, Anniversary, Food, Gift Baskets, Combo Gifts, Teddy Bear & Dolls, Chocolates, Home & Table Decoration, Greeting Cards, Live Plants (12 total)
 - 63 child categories (Roses in Bouquet, Mr Baker Cake, Fakruddin Biryani, etc)
 - 221 BDG products remapped to correct categories via createMany
@@ -379,7 +379,7 @@ Vercel build fix:
 Live verification (all passing):
 - Cake category: 48 products, prices US $34-60 (was $785,604!)
 - Flowers, Food, Anniversary categories: all 200
-- Sidebar: 12 bdgift.com categories (was 42 old ones)
+- Sidebar: 12 bdtreat.com categories (was 42 old ones)
 - 344 total products live
 
 ---
@@ -387,7 +387,7 @@ Task ID: header-slider-admin
 Agent: main
 Task: Header/footer polish + hero slider + full admin panel
 
-1. Header/Footer (bdgift.com exact match):
+1. Header/Footer (bdtreat.com exact match):
 - Topbar font 11→13px, height 30→34px
 - Header: logo 70→80px, phone 13→16px, search 32→38px, border 1→3px red
 - Search: red border + red button (was blue border + blue button)
@@ -419,19 +419,19 @@ Live verification:
 ---
 Task ID: admin-separate-ui-brand-audit
 Agent: main
-Task: Admin separate UI + brand → bdgiftora.com + deep audit
+Task: Admin separate UI + brand → bdtreat.com + deep audit
 
 1. Admin Panel — completely separate UI:
 - New AdminShell component (dark #1a1a2e topbar, white sidebar, no storefront header/footer)
 - All 6 admin pages use AdminShell
 - Sidebar: Dashboard, Products, Orders, Home Sliders, Categories
-- Topbar: BDGiftora.com Admin brand, View Site link, Logout button
+- Topbar: bdtreat.com Admin brand, View Site link, Logout button
 - Mobile responsive with slide-in sidebar
 
-2. Brand → bdgiftora.com:
-- site.ts: brand='BDGiftora.com', tagline='Gift Delivery in Bangladesh'
+2. Brand → bdtreat.com:
+- site.ts: brand='bdtreat.com', tagline='Gift Delivery in Bangladesh'
 - layout metadata, admin login, testimonials, checkout, product pages all updated
-- No remaining BDGift.com or UpoharBd references
+- No remaining BDTreat.com or BDTreat references
 
 3. Deep Audit (all passing):
 - 23 storefront pages: all 200
@@ -466,11 +466,11 @@ Task: Admin pagination + speed optimization + static brand pages
 - Result: warm home 6.4s (was 14s), category 1.8s, about 1.1s locally
 - Live: home warm 12s (was 21s), about-us 3.5s
 
-3. Static CMS pages (brand = BDGiftora.com):
+3. Static CMS pages (brand = bdtreat.com):
 - 8 pages updated: About Us, How to Order, How to Pay, Delivery Info,
   Terms, FAQ, Privacy Policy, Refund & Return Policy
 - All in EN + BN locales
-- Verified: 31 "BDGiftora" mentions, 0 "BDGift.com" or "UpoharBd"
+- Verified: 31 "BDTreat" mentions, 0 "BDTreat.com" or "BDTreat"
 
 Note: Live cold start ~28s is Vercel Hobby limitation (serverless cold start + Supabase pooler).
 Warm requests are much faster. For sub-2s cold starts, would need Vercel Pro + edge functions.

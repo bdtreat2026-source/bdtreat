@@ -4,9 +4,9 @@
 
 import fs from 'node:fs'
 import { execSync } from 'node:child_process'
-import { db } from '/home/z/giftora-fresh/src/lib/db.js'
+import { db } from '/home/z/bdtreat/src/lib/db.js'
 
-const IMG_DIR = '/home/z/giftora-fresh/public/products'
+const IMG_DIR = '/home/z/bdtreat/public/products'
 
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)) }
 

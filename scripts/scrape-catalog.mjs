@@ -2,13 +2,13 @@
 // Fast scraper: extract product name, price, image from category listing pages.
 // No need to visit each product page — all data is in the listing HTML.
 // Input: re-fetches category pages (cached from first scraper run)
-// Output: /tmp/bdgift_catalog.json
+// Output: /tmp/bdtreat_catalog.json
 
 import fs from 'node:fs'
 import { execSync } from 'node:child_process'
 
-const BASE = 'https://www.bdgift.com'
-const OUT = '/tmp/bdgift_catalog.json'
+const BASE = 'https://www.bdtreat.com'
+const OUT = '/tmp/bdtreat_catalog.json'
 
 const CATEGORY_SLUGS = [
   'c182-flower', 'c120-f1-roses-in-bouquet', 'c274-luxury-large-rose-arrangements',

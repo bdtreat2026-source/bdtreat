@@ -1,5 +1,5 @@
 -- ===========================================================================
--- BDGiftora — product edit enhancements migration
+-- BDTreat — product edit enhancements migration
 -- ===========================================================================
 -- Adds 3 new optional columns to support the enhanced product edit modal:
 --   1. Product.weightGrams   — weight in grams (for cakes, food, etc.)

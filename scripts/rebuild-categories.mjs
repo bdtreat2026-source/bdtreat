@@ -1,14 +1,14 @@
 #!/usr/bin/env node
-// Rebuild category tree to match bdgift.com structure + remap products.
-// bdgift.com top groups: Flowers, Birthday, Cake, Anniversary, Food, Gift Baskets, Combo Gifts
+// Rebuild category tree to match bdtreat.com structure + remap products.
+// bdtreat.com top groups: Flowers, Birthday, Cake, Anniversary, Food, Gift Baskets, Combo Gifts
 
-import { db } from '/home/z/giftora-fresh/src/lib/db.js'
+import { db } from '/home/z/bdtreat/src/lib/db.js'
 
 function slugify(s) {
   return s.toLowerCase().trim().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '')
 }
 
-// New top-level categories (bdgift.com structure)
+// New top-level categories (bdtreat.com structure)
 const NEW_TREE = [
   {
     name: 'Flowers',
@@ -52,8 +52,8 @@ const NEW_TREE = [
   { name: 'Live Plants', icon: 'plant', children: [] },
 ]
 
-// Map bdgift category slug → new (parent, child) names
-const BDGIFT_TO_NEW = {
+// Map bdtreat category slug → new (parent, child) names
+const BDTREAT_TO_NEW = {
   'c182-flower': ['Flowers', 'Roses in Bouquet'],
   'c120-f1-roses-in-bouquet': ['Flowers', 'Roses in Bouquet'],
   'c274-luxury-large-rose-arrangements': ['Flowers', 'Luxury Large Rose Arrangements'],
@@ -112,7 +112,7 @@ const BDGIFT_TO_NEW = {
 }
 
 async function main() {
-  console.log('Building new category tree (bdgift.com structure)...')
+  console.log('Building new category tree (bdtreat.com structure)...')
 
   // Create new top-level categories + children
   const catMap = new Map() // 'Parent>Child' → categoryId
@@ -164,7 +164,7 @@ async function main() {
     include: { categories: true },
   })
   // Load catalog once into a map
-  const catalog = JSON.parse(require('fs').readFileSync('/tmp/bdgift_catalog.json', 'utf8'))
+  const catalog = JSON.parse(require('fs').readFileSync('/tmp/bdtreat_catalog.json', 'utf8'))
   const catalogMap = new Map(catalog.map(c => [c.id, c]))
   console.log(`Remapping ${products.length} products...`)
 
@@ -174,7 +174,7 @@ async function main() {
     const prodData = catalogMap.get(bdgId)
     if (!prodData) { continue }
 
-    const mapping = BDGIFT_TO_NEW[prodData.categories[0]]
+    const mapping = BDTREAT_TO_NEW[prodData.categories[0]]
     if (!mapping) { continue }
 
     const [parentName, childName] = mapping

@@ -1,13 +1,13 @@
 #!/usr/bin/env node
-// Upload scraped bdgift.com products to our Supabase DB.
-// Maps bdgift categories to our existing category slugs.
+// Upload scraped bdtreat.com products to our Supabase DB.
+// Maps bdtreat categories to our existing category slugs.
 
-import { db } from '/home/z/giftora-fresh/src/lib/db.js'
+import { db } from '/home/z/bdtreat/src/lib/db.js'
 
-const CATALOG = '/tmp/bdgift_catalog.json'
+const CATALOG = '/tmp/bdtreat_catalog.json'
 const USD_TO_BDT = 110 // approx rate
 
-// Map bdgift category slug → our category slug
+// Map bdtreat category slug → our category slug
 const CAT_MAP = {
   'c182-flower': 'fresh-flower-and-roses',
   'c120-f1-roses-in-bouquet': 'fresh-flower-and-roses',

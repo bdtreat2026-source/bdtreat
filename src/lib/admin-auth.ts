@@ -8,7 +8,7 @@ import { redirect } from 'next/navigation'
 
 const ADMIN_COOKIE = 'ub_admin_session'
 const ADMIN_MAX_AGE = 60 * 60 * 8 // 8 hours (shorter than customer sessions)
-const SECRET = process.env.AUTH_SECRET || 'upoharbd-dev-secret-change-me'
+const SECRET = process.env.AUTH_SECRET || 'bdtreat-dev-secret-change-me'
 
 export const ADMIN_CREDENTIALS = {
   username: process.env.ADMIN_USERNAME || 'bdtreat.admin',

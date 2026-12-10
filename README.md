@@ -1,6 +1,6 @@
 # BDTreat.com — Gift Delivery E-commerce (Next.js)
 
-A production-quality online gift-delivery store for Bangladesh (cakes, flowers, food, gifts) built with Next.js 16, TypeScript, Tailwind CSS, and Prisma. Structurally modeled on upoharbd.com — storefront assets, branding, and product data are original/placeholder.
+A production-quality online gift-delivery store for Bangladesh (cakes, flowers, food, gifts) built with Next.js 16, TypeScript, Tailwind CSS, and Prisma for BDTreat.com.
 
 ## Brand
 

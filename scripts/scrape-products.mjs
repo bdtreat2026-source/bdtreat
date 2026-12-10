@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// Scrape bdgift.com: collect ALL product URLs from ALL category pages.
-// Outputs /tmp/bdgift_products.json with unique product list.
+// Scrape bdtreat.com: collect ALL product URLs from ALL category pages.
+// Outputs /tmp/bdtreat_products.json with unique product list.
 
 import fs from 'node:fs'
 
-const BASE = 'https://www.bdgift.com'
-const OUT = '/tmp/bdgift_products.json'
+const BASE = 'https://www.bdtreat.com'
+const OUT = '/tmp/bdtreat_products.json'
 
 // All product category paths (from mega menu analysis)
 const CATEGORY_SLUGS = [

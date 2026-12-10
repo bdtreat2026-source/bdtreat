@@ -1,14 +1,14 @@
 #!/usr/bin/env node
-// Scrape product details from bdgift.com product pages.
-// Input: /tmp/bdgift_products.json (list of product URLs)
-// Output: /tmp/bdgift_product_details.json (with name, price, images, description)
+// Scrape product details from bdtreat.com product pages.
+// Input: /tmp/bdtreat_products.json (list of product URLs)
+// Output: /tmp/bdtreat_product_details.json (with name, price, images, description)
 
 import fs from 'node:fs'
 import { execSync } from 'node:child_process'
 
-const INPUT = '/tmp/bdgift_products.json'
-const OUTPUT = '/tmp/bdgift_product_details.json'
-const BASE = 'https://www.bdgift.com'
+const INPUT = '/tmp/bdtreat_products.json'
+const OUTPUT = '/tmp/bdtreat_product_details.json'
+const BASE = 'https://www.bdtreat.com'
 
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)) }
 
@@ -53,7 +53,7 @@ function extractDetails(html, product) {
   const titleMatch = html.match(/<title>([^<]+)<\/title>/i)
   let name = titleMatch?.[1]?.trim() || product.slug.replace(/-/g, ' ')
   // Clean common suffixes
-  name = name.replace(/\s*[-|]\s*BDGift.*$/i, '').replace(/\s*-\s*Send.*$/i, '').trim()
+  name = name.replace(/\s*[-|]\s*BDTreat.*$/i, '').replace(/\s*-\s*Send.*$/i, '').trim()
 
   // Price — look for US$ pattern
   const priceMatch = html.match(/US\$\s*([\d,]+\.?\d*)/i)
@@ -65,7 +65,7 @@ function extractDetails(html, product) {
     .filter((p) => !p.includes('sideimage') && !p.includes('homepage') && !p.includes('banner'))
     .map((p) => `${BASE}/${p}`)
   // Also catch absolute image URLs
-  const absImgs = [...html.matchAll(/src="(https?:\/\/[^"]*bdgift[^"]+\.(?:jpg|jpeg|png|webp)[^"]*)"/gi)].map((m) => m[1])
+  const absImgs = [...html.matchAll(/src="(https?:\/\/[^"]*bdtreat[^"]+\.(?:jpg|jpeg|png|webp)[^"]*)"/gi)].map((m) => m[1])
   const allImgs = [...new Set([...imgs, ...absImgs])].slice(0, 5)
 
   // Description — extract <p> blocks with substantial content (the product description)

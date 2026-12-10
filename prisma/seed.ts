@@ -1,5 +1,5 @@
 // ============================================================================
-// prisma/seed.ts — UpoharBd clone (Bangladesh gift-delivery e-commerce)
+// prisma/seed.ts — BDTreat.com (Bangladesh gift-delivery e-commerce)
 // Idempotent: clears tables in dependency order then inserts full sample data.
 // Run with: `bun run db:seed`
 // ============================================================================

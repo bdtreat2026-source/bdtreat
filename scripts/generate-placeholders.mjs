@@ -1,4 +1,4 @@
-// Placeholder SVG generator for UpoharBd clone.
+// Placeholder SVG generator for BDTreat clone.
 // Generates all SVG assets under /public/placeholders/.
 // Run: node scripts/generate-placeholders.mjs
 
@@ -486,7 +486,7 @@ function buildOG() {
       ${logoGrid(0, 0, 12, 1.5)}
     </g>
     <!-- wordmark -->
-    <text x="470" y="305" font-family="ui-sans-serif, system-ui, sans-serif" font-size="96" font-weight="800" fill="#ffffff">UpoharBd</text>
+    <text x="470" y="305" font-family="ui-sans-serif, system-ui, sans-serif" font-size="96" font-weight="800" fill="#ffffff">BDTreat</text>
     <text x="475" y="365" font-family="ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="500" fill="#eaf6e2">Gift Delivery in Bangladesh</text>
     <rect x="475" y="400" width="220" height="4" rx="2" fill="${BRAND.lime}"/>
     <text x="475" y="455" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" fill="#dfeecf" opacity="0.9">Cakes · Flowers · Teddies · Hampers · Sweets</text>

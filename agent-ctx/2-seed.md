@@ -1,7 +1,7 @@
 # Task 2 — full-stack-developer (seed)
 
 ## Task
-Generate `prisma/seed.ts` with comprehensive sample data for the UpoharBd clone (Bangladesh gift-delivery e-commerce). Idempotent. Verified with `bun run db:seed`.
+Generate `prisma/seed.ts` with comprehensive sample data for the BDTreat clone (Bangladesh gift-delivery e-commerce). Idempotent. Verified with `bun run db:seed`.
 
 ## Work Log
 - Read worklog.md (Task 0 bootstrap), prisma/schema.prisma, upload/PROJECT_INSTRUCTIONS.md (full).
@@ -69,7 +69,7 @@ Generate `prisma/seed.ts` with comprehensive sample data for the UpoharBd clone 
 - Currency cookie should default to USD; BDT rateFromBdt=1; prices stored in BDT as Decimal.
 - Product slugs are unique and equal to `slugify(name)`. Category slugs use the same slugify; top-level categories' slugs are the canonical lookup keys (sub-categories with the same slug — e.g. `teddy-bear-and-soft-toys` under Gifts for Kids — do NOT shadow the top-level).
 - Banner payload is a JSON-encoded STRING (not a Json field per the actual schema). Decoders must `JSON.parse(banner.payload)`.
-- Setting.value is also a JSON-encoded STRING. `JSON.parse('"UpoharBd"')` returns the bare string.
+- Setting.value is also a JSON-encoded STRING. `JSON.parse('"BDTreat"')` returns the bare string.
 - Coupon.appliesTo stored as `JSON.stringify("ALL_PACKAGES")` (i.e. `'"ALL_PACKAGES"'`).
 - Placeholder image URLs referenced (not yet existing as files in `/public/placeholders/`):
   - `/placeholders/products/{teddy|flower|cake|food|sweets|dress|generic}-NN.svg`

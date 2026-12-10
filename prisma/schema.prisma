@@ -1,4 +1,4 @@
-// Prisma schema — UpoharBd clone (PostgreSQL / Supabase)
+// Prisma schema — BDTreat.com (PostgreSQL / Supabase)
 // Money stored as Decimal. JSON fields stored as Json.
 
 generator client {

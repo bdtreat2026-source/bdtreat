@@ -1,5 +1,5 @@
 -- ===========================================================================
--- BDGiftora — performance indexes migration
+-- BDTreat — performance indexes migration
 -- ===========================================================================
 -- Apply this in the Supabase SQL Editor (Dashboard → SQL Editor → New query)
 -- OR via psql: `psql "$DATABASE_URL" -f prisma/migrations/add-perf-indexes.sql`

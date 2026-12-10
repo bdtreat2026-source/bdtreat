@@ -7,7 +7,7 @@ import { db } from '@/lib/db'
 
 const SESSION_COOKIE = 'ub_session'
 const SESSION_MAX_AGE = 60 * 60 * 24 * 30 // 30 days
-const SECRET = process.env.AUTH_SECRET || 'upoharbd-dev-secret-change-me'
+const SECRET = process.env.AUTH_SECRET || 'bdtreat-dev-secret-change-me'
 
 export async function hashPassword(pw: string): Promise<string> {
   return bcrypt.hash(pw, 12)
