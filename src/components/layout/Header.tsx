@@ -50,7 +50,7 @@ export function Header() {
           </Link>
           <div className="logo-meta">
             <a
-              href="https://wa.me/8801719818182"
+              href="https://wa.me/8801632261656"
               aria-label="Chat on WhatsApp"
               className="header-whatsapp-btn"
               target="_blank"
@@ -61,7 +61,7 @@ export function Header() {
               </span>
               <span className="header-whatsapp-text">
                 <span className="header-whatsapp-label">Chat on WhatsApp</span>
-                <small className="header-whatsapp-number">+880 1719-818182</small>
+                <small className="header-whatsapp-number">+880 1632-261656</small>
               </span>
             </a>
           </div>

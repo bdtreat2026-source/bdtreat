@@ -15,8 +15,8 @@ export const siteConfig = {
   tradeLicense: 'Gift Delivery Service Trading License in Bangladesh (Sample — update with real license)',
   // Contact info
   email: 'info@bdtreat.com',
-  phone: '+8801719818182',
-  whatsapp: '+8801719818182',
+  phone: '+8801632261656',
+  whatsapp: '+8801632261656',
   address: '21/3, Johurabad, Darussalam, Mirpur 1, Dhaka 1216',
   defaultCitySlug: 'dhaka',
   orderPrefix: 'BT',
@@ -28,7 +28,7 @@ export const siteConfig = {
   // where to send money. Override at runtime via the `site:settings` row in
   // the Setting table (JSON) if you want to change without redeploying.
   payments: {
-    bkashPersonalNumber: '+8801719818182',
+    bkashPersonalNumber: '+8801632261656',
     bkashMerchantNumber: '', // leave empty if not used
     bankAccount: {
       name: 'BDTreat',

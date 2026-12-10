@@ -311,8 +311,8 @@ export default async function CompletePage({
           }}
         >
           Questions about your order? Contact us at{' '}
-          <a href="tel:+8801719818182" style={{ color: '#1a1a2e', fontWeight: 700 }}>
-            <Phone size={11} style={{ display: 'inline', verticalAlign: 'middle' }} /> +880 1719-818182
+          <a href="tel:+8801632261656" style={{ color: '#1a1a2e', fontWeight: 700 }}>
+            <Phone size={11} style={{ display: 'inline', verticalAlign: 'middle' }} /> +880 1632-261656
           </a>{' '}
           or{' '}
           <a href="mailto:info@bdtreat.com" style={{ color: '#1a1a2e', fontWeight: 700 }}>

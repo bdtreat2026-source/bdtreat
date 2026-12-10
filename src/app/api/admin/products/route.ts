@@ -95,7 +95,7 @@ export async function POST(req: Request) {
   while (await db.product.findUnique({ where: { slug: uniqueSlug } })) {
     uniqueSlug = `${rawSlug}-${i++}`
   }
-  const sku = 'BG-' + Date.now().toString().slice(-8)
+  const sku = 'BT-' + Date.now().toString().slice(-8)
 
   let categoryId: number | undefined
   if (categorySlug) {

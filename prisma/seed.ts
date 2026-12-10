@@ -1359,7 +1359,7 @@ async function main(): Promise<void> {
   console.log('⚙️  Seeding settings...')
   const settings: { key: string; value: unknown }[] = [
     { key: 'site.brand', value: 'BDTreat.com' },
-    { key: 'site.phone', value: '+8801719818182' },
+    { key: 'site.phone', value: '+8801632261656' },
     { key: 'site.email', value: 'info@bdtreat.com' },
     { key: 'site.tagline', value: 'Make Life Sweeter — Gift Delivery in Bangladesh' },
     { key: 'site.legalName', value: 'BDTreat' },
