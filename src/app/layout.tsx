@@ -44,8 +44,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             each origin by opening the TCP+TLS connection in parallel with
             HTML parsing. Order matters: preconnect first, then dns-prefetch
             as a fallback for browsers that don't support preconnect. */}
-        <link rel="preconnect" href="https://ymquocspwnnfpjitziow.supabase.co" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://ymquocspwnnfpjitziow.supabase.co" />
+        <link rel="preconnect" href="https://bukrcvvpzhmplpevcdsw.supabase.co" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://bukrcvvpzhmplpevcdsw.supabase.co" />
         <link rel="preconnect" href="https://embed.tawk.to" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://embed.tawk.to" />
       </head>
@@ -70,7 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             (function(){
             var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
             s1.async=true;
-            s1.src='https://embed.tawk.to/6ae6d559896a4b3c363006fc/1k6ar2q79';
+            s1.src='https://embed.tawk.to/6b1d2c7d02d05343c2c46dc0/1k9kvbisl';
             s1.charset='UTF-8';
             s1.setAttribute('crossorigin','*');
             s0.parentNode.insertBefore(s1,s0);
