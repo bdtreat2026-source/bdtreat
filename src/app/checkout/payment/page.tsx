@@ -1,7 +1,13 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { CheckoutPaymentView } from './CheckoutPaymentView'
 
 export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  title: 'Checkout — Payment',
+  alternates: { canonical: '/checkout/payment' },
+}
 
 export default function Page() {
   return (

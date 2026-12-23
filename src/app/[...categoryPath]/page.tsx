@@ -10,9 +10,69 @@ import type { Metadata } from 'next'
 // `bustCategory`/`bustProduct` fires (which calls revalidateTag).
 export const revalidate = 600 // 10 min — matches CATEGORY_PAGE TTL
 
-export const metadata: Metadata = {
-  title: 'BDTreat.com — Send Gifts to Bangladesh',
-  description: 'Send gifts to Bangladesh. Gift Delivery in Bangladesh.',
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ categoryPath: string[] }>
+}): Promise<Metadata> {
+  const { categoryPath } = await params
+  const fallbackPath = '/' + categoryPath.map((s) => encodeURIComponent(s)).join('/')
+
+  try {
+    const resolved = await resolveCategoryPath(categoryPath, 'en').catch(() => null)
+    if (resolved && resolved.length > 0) {
+      const leaf = resolved[resolved.length - 1]
+      const canonicalPath = '/' + resolved.map((c) => encodeURIComponent(c.slug)).join('/')
+      const titleText = leaf.seoTitle || leaf.name
+      const description =
+        leaf.seoDescription ||
+        leaf.description ||
+        `Order ${leaf.name} online for gift delivery in Bangladesh from BDTreat.com.`
+
+      return {
+        title: titleText.includes('BDTreat') ? { absolute: titleText } : titleText,
+        description,
+        alternates: { canonical: canonicalPath },
+        openGraph: {
+          title: titleText.includes('BDTreat') ? titleText : `${titleText} — BDTreat.com`,
+          description,
+          url: canonicalPath,
+        },
+      }
+    }
+
+    if (categoryPath.length === 1) {
+      const slug = categoryPath[0]
+      const cms = await db.cmsPage
+        .findUnique({ where: { slug_locale: { slug, locale: 'en' } } })
+        .catch(() => null)
+      if (cms) {
+        const canonicalPath = `/${encodeURIComponent(cms.slug)}`
+        const titleText = cms.metaTitle || cms.title
+        const description =
+          cms.metaDescription ||
+          `${cms.title} — BDTreat.com online gift delivery in Bangladesh.`
+        return {
+          title: titleText.includes('BDTreat') ? { absolute: titleText } : titleText,
+          description,
+          alternates: { canonical: canonicalPath },
+          openGraph: {
+            title: titleText.includes('BDTreat') ? titleText : `${titleText} — BDTreat.com`,
+            description,
+            url: canonicalPath,
+          },
+        }
+      }
+    }
+  } catch {
+    // Fall through to default metadata below
+  }
+
+  return {
+    title: 'Send Gifts to Bangladesh',
+    description: 'Send gifts to Bangladesh. Gift Delivery in Bangladesh.',
+    alternates: { canonical: fallbackPath },
+  }
 }
 
 export default async function CategoryPage({

@@ -69,7 +69,10 @@ export function Header() {
 
         {/* === MIDDLE: brand slogan (desktop + responsive) === */}
         <div className="header-slogan" aria-label="Brand slogan">
-          <span className="header-slogan-text">আপনার পছন্দ, প্রিয়জনের আনন্দ</span>
+          <span className="header-slogan-wrap">
+            <span className="header-slogan-text">উপহারে পৌঁছে দিন ভালোবাসা</span>
+            <span className="header-slogan-heart" aria-hidden="true">❤️</span>
+          </span>
         </div>
 
         {/* === RIGHT: welcome + links + cart info === */}

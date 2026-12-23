@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { db } from '@/lib/db'
@@ -7,6 +8,18 @@ import { toNumber } from '@/lib/money'
 import { CheckCircle2, Phone, Mail, Clock, Package, Truck, Home } from 'lucide-react'
 
 export const dynamic = 'force-dynamic'
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ orderNo: string }>
+}): Promise<Metadata> {
+  const { orderNo } = await params
+  return {
+    title: `Order Confirmed — ${orderNo}`,
+    alternates: { canonical: `/checkout/complete/${encodeURIComponent(orderNo)}` },
+  }
+}
 
 export default async function CompletePage({
   params,

@@ -1,8 +1,16 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { Breadcrumb } from '@/components/layout/Breadcrumb'
 import { ProductGridClient } from '@/components/product/ProductGridClient'
 
 export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  title: 'Search Gifts',
+  description: 'Search cakes, flowers, sweets, hampers, and gift packages for delivery in Bangladesh on BDTreat.com.',
+  alternates: { canonical: '/search' },
+  openGraph: { url: '/search' },
+}
 
 export default async function SearchPage({
   searchParams,

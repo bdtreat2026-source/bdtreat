@@ -1,6 +1,16 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { HomeClient } from '@/components/home/HomeClient'
 import { getHomeData } from '@/lib/home-data'
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    url: '/',
+  },
+}
 
 // ISR homepage — the page HTML is cached at the CDN edge and regenerated at
 // most every 15 minutes (or immediately when an admin mutation calls

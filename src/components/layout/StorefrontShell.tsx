@@ -65,7 +65,7 @@ export async function resolveCategoryPath(slugs: string[], locale: string = 'en'
         parentId: true,
         cityId: true,
         icon: true,
-        i18n: { select: { locale: true, name: true, description: true } },
+        i18n: { select: { locale: true, name: true, description: true, seoTitle: true, seoDescription: true } },
       },
     })
 
@@ -82,6 +82,8 @@ export async function resolveCategoryPath(slugs: string[], locale: string = 'en'
       slug: string
       name: string
       description?: string | null
+      seoTitle?: string | null
+      seoDescription?: string | null
       icon?: string | null
       parentId: number | null
       cityId: number | null
@@ -98,6 +100,8 @@ export async function resolveCategoryPath(slugs: string[], locale: string = 'en'
         slug: cat.slug,
         name: i18n?.name || cat.slug,
         description: i18n?.description || null,
+        seoTitle: i18n?.seoTitle || null,
+        seoDescription: i18n?.seoDescription || null,
         icon: cat.icon,
         parentId: cat.parentId,
         cityId: cat.cityId,

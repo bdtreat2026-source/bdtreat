@@ -1,9 +1,17 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { Breadcrumb } from '@/components/layout/Breadcrumb'
 import { ContactForm } from '@/components/ContactForm'
 import { siteConfig } from '@/config/site'
 
 export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  title: 'Contact Us',
+  description: 'Contact BDTreat.com for gift delivery inquiries, custom orders, or support anywhere in Bangladesh.',
+  alternates: { canonical: '/contact-us' },
+  openGraph: { url: '/contact-us' },
+}
 
 export default function Page() {
   return (

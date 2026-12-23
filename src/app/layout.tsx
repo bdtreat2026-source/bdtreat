@@ -4,9 +4,10 @@ import './globals.css'
 import { LocaleProvider, CurrencyProvider, CartProvider } from '@/components/providers'
 import { Toaster } from '@/components/ui/sonner'
 import { siteConfig } from '@/config/site'
+import { getSiteUrl } from '@/lib/site-url'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://bdtreat.com'),
+  metadataBase: new URL(getSiteUrl()),
   title: {
     default: `${siteConfig.brand} — ${siteConfig.tagline}`,
     template: `%s — ${siteConfig.brand}`,
@@ -22,6 +23,17 @@ export const metadata: Metadata = {
     'cake delivery Dhaka',
     'flower delivery Bangladesh',
   ],
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   openGraph: {
     title: `${siteConfig.brand} — ${siteConfig.tagline}`,
     description: 'Order gift, cake, flower online for home delivery in Bangladesh.',

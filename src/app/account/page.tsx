@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { Breadcrumb } from '@/components/layout/Breadcrumb'
@@ -7,6 +8,11 @@ import { toNumber } from '@/lib/money'
 import { redirect } from 'next/navigation'
 
 export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  title: 'My Account',
+  alternates: { canonical: '/account' },
+}
 
 export default async function AccountPage() {
   const user = await getCurrentUser()

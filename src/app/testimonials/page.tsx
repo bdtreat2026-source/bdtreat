@@ -1,9 +1,17 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { Breadcrumb } from '@/components/layout/Breadcrumb'
 import { TestimonialForm } from '@/components/TestimonialForm'
 import { db } from '@/lib/db'
 
 export const dynamic = "force-dynamic"
+
+export const metadata: Metadata = {
+  title: 'Customer Testimonials',
+  description: 'Read verified reviews and stories from customers who sent gifts to loved ones in Bangladesh with BDTreat.com.',
+  alternates: { canonical: '/testimonials' },
+  openGraph: { url: '/testimonials' },
+}
 
 export default async function TestimonialsPage() {
   const testimonials = await db.testimonial.findMany({
