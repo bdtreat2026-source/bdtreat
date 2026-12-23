@@ -1361,7 +1361,7 @@ async function main(): Promise<void> {
     { key: 'site.brand', value: 'BDTreat.com' },
     { key: 'site.phone', value: '+8801632261656' },
     { key: 'site.email', value: 'info@bdtreat.com' },
-    { key: 'site.tagline', value: 'Make Life Sweeter — Gift Delivery in Bangladesh' },
+    { key: 'site.tagline', value: 'Send Love with Gifts — Gift Delivery in Bangladesh' },
     { key: 'site.legalName', value: 'BDTreat' },
   ]
   for (const s of settings) {

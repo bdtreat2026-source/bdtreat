@@ -8,7 +8,7 @@ export const siteConfig = {
   // Wordmark colours match the uploaded BDTreat logo (BD=purple, Treat=red)
   brandColors: { first: 'var(--c-brand-blue)', second: 'var(--c-brand-red)', third: 'var(--c-brand-blue)' },
   logoUrl: '/brand-logo.jpg',
-  tagline: 'Make Life Sweeter — Gift Delivery in Bangladesh',
+  tagline: 'Send Love with Gifts — Gift Delivery in Bangladesh',
   taglineBn: '২০০৪ সাল থেকে সেবা দিচ্ছি',
   legalName: 'BDTreat',
   abn: '00 000 000 000',

@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { Breadcrumb } from '@/components/layout/Breadcrumb'
 import { ProductCard, type ProductCardData } from '@/components/product/ProductCard'
@@ -5,6 +6,13 @@ import { db } from '@/lib/db'
 import { toNumber } from '@/lib/money'
 
 export const dynamic = "force-dynamic"
+
+export const metadata: Metadata = {
+  title: 'Sale Items — Discounted Gifts',
+  description: 'Shop discounted gifts, cakes, and flowers with 5%–10% off for delivery across Bangladesh on BDTreat.com.',
+  alternates: { canonical: '/saleitems' },
+  openGraph: { url: '/saleitems' },
+}
 
 export default async function SaleItemsPage() {
   const products = await db.product.findMany({

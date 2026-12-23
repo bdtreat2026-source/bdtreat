@@ -26,6 +26,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>
 }): Promise<Metadata> {
   const { slug } = await params
+  const fallbackCanonical = `/product/${encodeURIComponent(slug)}`
   try {
     const result = await cached(
       `product:${slug}`,
@@ -34,29 +35,40 @@ export async function generateMetadata({
       () => loadProductDetail(slug),
     )
     if (!result) {
-      return { title: 'Product — BDTreat.com' }
+      return {
+        title: 'Product',
+        alternates: { canonical: fallbackCanonical },
+      }
     }
     const { product } = result
     const i18n = product.i18n[0]
     const name = i18n?.name || product.slug
+    const canonicalPath = `/product/${encodeURIComponent(product.slug)}`
     const metaTitle = i18n?.metaTitle || `${name} — BDTreat.com`
     const metaDescription =
       i18n?.metaDescription ||
       i18n?.shortDescription?.split('|')[0] ||
       `Order ${name} online for gift delivery in Bangladesh. BDTreat.com.`
     return {
-      title: metaTitle,
+      title: metaTitle.includes('BDTreat') ? { absolute: metaTitle } : metaTitle,
       description: metaDescription,
+      alternates: {
+        canonical: canonicalPath,
+      },
       openGraph: {
         title: metaTitle,
         description: metaDescription,
+        url: canonicalPath,
         images: product.images[0]
           ? [{ url: product.images[0].url, alt: name }]
           : undefined,
       },
     }
   } catch {
-    return { title: 'Product — BDTreat.com' }
+    return {
+      title: 'Product',
+      alternates: { canonical: fallbackCanonical },
+    }
   }
 }
 

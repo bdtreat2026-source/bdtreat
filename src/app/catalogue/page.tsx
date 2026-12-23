@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { Breadcrumb } from '@/components/layout/Breadcrumb'
 import Link from 'next/link'
@@ -5,6 +6,13 @@ import { db } from '@/lib/db'
 import { ProductGridClient } from '@/components/product/ProductGridClient'
 
 export const dynamic = "force-dynamic"
+
+export const metadata: Metadata = {
+  title: 'Full Gift Catalogue',
+  description: 'Browse all gift categories, cakes, flowers, sweets, and hampers for delivery in Bangladesh on BDTreat.com.',
+  alternates: { canonical: '/catalogue' },
+  openGraph: { url: '/catalogue' },
+}
 
 export default async function CataloguePage() {
   const categories = await db.category.findMany({

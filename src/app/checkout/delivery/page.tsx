@@ -1,8 +1,14 @@
+import type { Metadata } from 'next'
 import { StorefrontShell } from '@/components/layout/StorefrontShell'
 import { CheckoutDeliveryView } from './CheckoutDeliveryView'
 import { db } from '@/lib/db'
 
 export const dynamic = 'force-dynamic'
+
+export const metadata: Metadata = {
+  title: 'Checkout — Delivery Details',
+  alternates: { canonical: '/checkout/delivery' },
+}
 
 export default async function Page() {
   const cities = await db.city.findMany({

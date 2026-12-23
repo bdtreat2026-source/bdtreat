@@ -290,7 +290,29 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   padding: 0 16px;
   min-width: 0;
 }
+.header-slogan-wrap {
+  display: inline-block;
+  /* Slogan uses the default --font-sans stack (no custom Bengali
+     webfont) — the original behaviour the site shipped with. The
+     Bengali glyphs fall back to whatever the OS provides, typically
+     Noto Sans Bengali on most systems. */
+  font-size: clamp(16px, 1.9vw, 24px);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1.8;
+  padding: 6px 0;
+  white-space: nowrap;
+  overflow: visible;
+  max-width: 100%;
+}
 .header-slogan-text {
+  display: inline;
+  /* Generous vertical padding expands the background-clip: text paint box
+     above tall Bengali ascenders/diacritics (উ, ৌ, ঁ, ি) and below
+     descenders so glyphs are never sliced at the top or bottom edge. */
+  padding: 0.35em 0 0.2em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
   /* Background is 200% wide so we can sweep the gradient across the text
      from left to right. Start position 0% means the gradient's left edge
      (brand red) sits on the first glyph; the right half (brand blue) is
@@ -307,18 +329,6 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: var(--c-brand-red);
-  /* Slogan uses the default --font-sans stack (no custom Bengali
-     webfont) — the original behaviour the site shipped with. The
-     Bengali glyphs fall back to whatever the OS provides, typically
-     Noto Sans Bengali on most systems. */
-  font-size: clamp(17px, 2vw, 24px);
-  font-weight: 700;
-  letter-spacing: 0.2px;
-  line-height: 1.3;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  max-width: 100%;
   /* Heavier feel on a gradient-clipped text: a small drop-shadow darkens
      the glyph edges (text-shadow can't tint a transparent-filled glyph,
      but filter:drop-shadow can). Combined with weight 700 of the brand
@@ -330,6 +340,11 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
      then holds the final gradient. Honours prefers-reduced-motion so
      users who opted out of motion see the final gradient immediately. */
   animation: header-slogan-shimmer 2.6s ease-out 1 forwards;
+}
+.header-slogan-heart {
+  display: inline;
+  margin-left: 3px;
+  -webkit-text-fill-color: initial;
 }
 @keyframes header-slogan-shimmer {
   0%   { background-position: 0% 0%; }
@@ -860,6 +875,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 
 /* ---------------- Responsive ---------------- */
 @media (max-width: 1024px) {
+  .header-slogan-wrap { white-space: normal; }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
   .related-grid { grid-template-columns: repeat(3, 1fr); }
   .cart-layout { grid-template-columns: 1fr; }
@@ -891,9 +907,10 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
     order: 5;
     padding: 4px 6px;
   }
-  .header-slogan-text {
+  .header-slogan-wrap {
     font-size: clamp(15px, 4.5vw, 19px);
     white-space: normal;
+    overflow: visible;
   }
 
   /* Nav */
