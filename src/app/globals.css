@@ -296,17 +296,23 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
      webfont) — the original behaviour the site shipped with. The
      Bengali glyphs fall back to whatever the OS provides, typically
      Noto Sans Bengali on most systems. */
-  font-size: clamp(17px, 2vw, 24px);
+  font-size: clamp(16px, 1.9vw, 24px);
   font-weight: 700;
   letter-spacing: 0.2px;
-  line-height: 1.35;
-  padding: 2px 0;
+  line-height: 1.8;
+  padding: 6px 0;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow: visible;
   max-width: 100%;
 }
 .header-slogan-text {
+  display: inline;
+  /* Generous vertical padding expands the background-clip: text paint box
+     above tall Bengali ascenders/diacritics (উ, ৌ, ঁ, ি) and below
+     descenders so glyphs are never sliced at the top or bottom edge. */
+  padding: 0.35em 0 0.2em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
   /* Background is 200% wide so we can sweep the gradient across the text
      from left to right. Start position 0% means the gradient's left edge
      (brand red) sits on the first glyph; the right half (brand blue) is
@@ -869,6 +875,7 @@ h1, h2, h3, h4 { margin: 0 0 8px; font-weight: 700; }
 
 /* ---------------- Responsive ---------------- */
 @media (max-width: 1024px) {
+  .header-slogan-wrap { white-space: normal; }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
   .related-grid { grid-template-columns: repeat(3, 1fr); }
   .cart-layout { grid-template-columns: 1fr; }
