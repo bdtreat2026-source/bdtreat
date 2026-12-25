@@ -45,10 +45,10 @@
 
   /* Sizing — BDTreat.com container */
   --content-width: 1170px;
-  --sidebar-width: 220px;
+  --sidebar-width: 240px;
   --topbar-h: 34px;
   --header-h: 100px;
-  --nav-h: 46px;
+  --nav-h: 50px;
 
   /* Fonts */
   --font-sans: Arial, Helvetica, 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;

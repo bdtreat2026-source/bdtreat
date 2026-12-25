@@ -31,18 +31,20 @@ export default async function CataloguePage() {
         {categories.map((cat) => {
           const name = cat.i18n[0]?.name || cat.slug
           return (
-            <div key={cat.id} style={{ marginBottom: 16 }}>
-              <h2 style={{ fontSize: 15, color: 'var(--c-green-dark)' }}>
-                <Link href={`/${cat.slug}`}>{name}</Link>
+            <div key={cat.id} style={{ marginBottom: 18 }}>
+              <h2 style={{ fontSize: 18, color: 'var(--c-brand-blue)', display: 'flex', alignItems: 'center', gap: 6 }}>
+                <span style={{ color: 'var(--c-brand-red)', fontWeight: 900 }} aria-hidden="true">➔</span>
+                <Link href={`/${cat.slug}`} style={{ color: 'var(--c-brand-blue)' }}>{name}</Link>
               </h2>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, fontSize: 12 }}>
-                <Link href={`/${cat.slug}`} className="text-green">All {name} »</Link>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, fontSize: 14, paddingLeft: 22 }}>
+                <Link href={`/${cat.slug}`} style={{ color: 'var(--c-brand-blue)', fontWeight: 600 }}>All {name} »</Link>
                 {cat.children.map((ch) => {
                   const chName = ch.i18n[0]?.name || ch.slug
                   return (
-                    <span key={ch.id}>
-                      <span className="muted">|</span>{' '}
-                      <Link href={`/${cat.slug}/${ch.slug}`} className="text-green">{chName}</Link>
+                    <span key={ch.id} style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+                      <span className="muted">|</span>
+                      <span style={{ color: 'var(--c-brand-red)', fontSize: 12 }} aria-hidden="true">➔</span>
+                      <Link href={`/${cat.slug}/${ch.slug}`} style={{ color: 'var(--c-brand-blue)', fontWeight: 500 }}>{chName}</Link>
                     </span>
                   )
                 })}

@@ -43,6 +43,21 @@ type SidebarWidgets = {
   news?: { title: string; slug: string }[]
 }
 
+function RedArrowIcon({ size = 14 }: { size?: number }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M13.172 12 8.222 7.05l1.414-1.414L16 12l-6.364 6.364-1.414-1.414L13.172 12z" />
+      <path d="M4 11h10v2H4z" />
+    </svg>
+  )
+}
+
 export function Sidebar({
   categories,
   activeSlug,
@@ -88,7 +103,7 @@ export function Sidebar({
                     href={c.href}
                     className={`sidebar-item ${active ? 'sidebar-item-active' : ''}`}
                   >
-                    <span className="sidebar-arrow">›</span>
+                    <span className="sidebar-arrow"><RedArrowIcon size={16} /></span>
                     <span className="sidebar-label">{c.name}</span>
                   </Link>
                   {hasChildren && (
@@ -96,7 +111,7 @@ export function Sidebar({
                       {c.children!.map((sub) => (
                         <li key={sub.id}>
                           <Link href={sub.href} className="sidebar-subitem">
-                            <span className="sidebar-subarrow">›</span>
+                            <span className="sidebar-subarrow"><RedArrowIcon size={13} /></span>
                             <span>{sub.name}</span>
                           </Link>
                         </li>
